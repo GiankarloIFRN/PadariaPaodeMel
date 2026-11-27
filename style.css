@@ -1,0 +1,38 @@
+/* Estilos gerais */
+body {
+    background-color: #FDF8F2;
+    color: #3E2723;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-serif-title {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Padrão de favo de mel */
+.honeycomb-bg {
+    background-image: radial-gradient(#D98A2B 0.75px, transparent 0.75px), radial-gradient(#D98A2B 0.75px, #FDF8F2 0.75px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+}
+
+/* Transição suave */
+.drawer-transition {
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #FDF8F2;
+}
+::-webkit-scrollbar-thumb {
+    background: #D98A2B;
+    border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #B86E1D;
+}
+
