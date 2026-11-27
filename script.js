@@ -112,7 +112,7 @@
         let cart = [];
         let deliveryMethod = 'retirada'; // 'retirada' ou 'entrega'
         const DELIVERY_FEE = 8.00;
-        const STORE_WHATSAPP = "5511998765432"; // Número ilustrativo formatado
+        const STORE_WHATSAPP = "000000000"; // Número fictício para testes
 
         // Formatação de moeda BRL
         function formatCurrency(value) {
