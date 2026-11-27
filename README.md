@@ -1,4 +1,4 @@
-#Storytelling de uma Padaria
+##Storytelling de uma Padaria
 
 O aroma de pão na chapa com manteiga derretida e o chiado do café recém-passado sempre foram a marca registrada da Padaria Pão de Mel, um refúgio acolhedor no coração da cidade. Atrás do balcão, Seu Antônio, com seu avental polvilhado de farinha, e Clara, a jovem atendente de sorriso fácil, formavam uma dupla imbativel. (Eles conheciam cada cliente pelo nome e sabiam exatamente como cada um gostava do seu café da manhã
 
