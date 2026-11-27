@@ -1098,20 +1098,20 @@
             const fee = deliveryMethod === 'entrega' ? DELIVERY_FEE : 0;
             const total = subtotal + fee;
 
-            let message = `🍯 *NOVO PEDIDO — PADARIA PÃO DE MEL* 🍯\n\n`;
-            message += `👤 *Cliente:* ${customerName}\n`;
-            message += `📍 *Modalidade:* ${deliveryMethod === 'entrega' ? 'Entrega Delivery' : 'Retirada na Loja'}\n\n`;
-            message += `🛍️ *Itens do Pedido:*\n`;
+            let message = `*NOVO PEDIDO — PADARIA PÃO DE MEL* \n\n`;
+            message += `*Cliente:* ${customerName}\n`;
+            message += `*Modalidade:* ${deliveryMethod === 'entrega' ? 'Entrega Delivery' : 'Retirada na Loja'}\n\n`;
+            message += `*Itens do Pedido:*\n`;
 
             cart.forEach(item => {
                 message += `• ${item.qty}x ${item.name} — ${formatCurrency(item.price * item.qty)}\n`;
             });
 
-            message += `\n💵 *Subtotal:* ${formatCurrency(subtotal)}\n`;
+            message += `\n *Subtotal:* ${formatCurrency(subtotal)}\n`;
             if (fee > 0) {
-                message += `🛵 *Taxa de Entrega:* ${formatCurrency(fee)}\n`;
+                message += ` *Taxa de Entrega:* ${formatCurrency(fee)}\n`;
             }
-            message += `✨ *Total a Pagar:* ${formatCurrency(total)}\n\n`;
+            message += ` *Total a Pagar:* ${formatCurrency(total)}\n\n`;
             message += `_Aguardo confirmação do horário da fornada!_`;
 
             const encodedMessage = encodeURIComponent(message);
@@ -1150,14 +1150,14 @@
             const notes = document.getElementById('order-notes').value.trim() || "Sem observações adicionais";
             const estimate = document.getElementById('order-estimate-total').textContent;
 
-            let msg = `🎁 *SOLICITAÇÃO DE ENCOMENDA PERSONALIZADA*\n\n`;
-            msg += `👤 *Nome:* ${name}\n`;
-            msg += `📅 *Data do Evento:* ${date}\n`;
-            msg += `🍯 *Item:* ${typeText}\n`;
-            msg += `🔢 *Quantidade:* ${qty} unidades\n`;
-            msg += `🎀 *Embalagem:* ${packText}\n`;
-            msg += `📝 *Observações:* ${notes}\n`;
-            msg += `💰 *Estimativa Calculada:* ${estimate}`;
+            let msg = ` *SOLICITAÇÃO DE ENCOMENDA PERSONALIZADA*\n\n`;
+            msg += ` *Nome:* ${name}\n`;
+            msg += ` *Data do Evento:* ${date}\n`;
+            msg += ` *Item:* ${typeText}\n`;
+            msg += ` *Quantidade:* ${qty} unidades\n`;
+            msg += ` *Embalagem:* ${packText}\n`;
+            msg += ` *Observações:* ${notes}\n`;
+            msg += ` *Estimativa Calculada:* ${estimate}`;
 
             window.open(`https://wa.me/${STORE_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
         }
