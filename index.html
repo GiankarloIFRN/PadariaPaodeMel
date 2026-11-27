@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pão de Mel — Padaria & Confeitaria Artesanal</title>
-    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -58,6 +57,46 @@
             }
         }
     </script>
+
+    <style>
+        /* Estilos complementares para animações e barra de rolagem */
+        body {
+            background-color: #FDF8F2;
+            color: #3E2723;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        
+        .font-serif-title {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* Padrão sutil de favo de mel para fundos selecionados */
+        .honeycomb-bg {
+            background-image: radial-gradient(#D98A2B 0.75px, transparent 0.75px), radial-gradient(#D98A2B 0.75px, #FDF8F2 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+
+        /* Transição suave do Drawer do Carrinho */
+        .drawer-transition {
+            transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDF8F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D98A2B;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #B86E1D;
+        }
+    </style>
 </head>
 <body class="antialiased selection:bg-honey-500 selection:text-white overflow-x-hidden">
 
@@ -66,14 +105,44 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 
-                <!-- Logo Artesanal -->
-                <a href="#inicio" class="flex items-center gap-3 group">
-                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-honey-400 to-honey-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
-                        <!-- Ícone SVG Favo / Pão de Mel -->
-                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 2L19 6V14L12 18L5 14V6L12 2Z" />
-                            <path d="M12 18V22" />
-                            <path d="M8 10C8 10 9.5 12 12 12C14.5 12 16 10 16 10" />
+                <!-- Logo Oficial 'Pão de Mel' com Favo de Mel e Ramo de Trigo (idêntico à image_7.png) -->
+                <a href="#inicio" class="flex items-center gap-3.5 group">
+                    <div class="relative w-12 h-12 flex items-center justify-center bg-cream rounded-xl group-hover:scale-105 transition-transform">
+                        <svg class="w-11 h-11" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Ramo de Trigo inclinado por cima (Baseado na image_7.png) -->
+                            <path d="M43 45C33.5 43.5 28.5 50.5 25 54.5" stroke="#D98A2B" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M28 54.5C31.5 52.5 35 51 39 50C37.5 47 34.5 45.5 31.5 47.5" fill="#E9BC82"/>
+                            <!-- Espigas (Par Esquerdo) -->
+                            <path d="M40 45C42.5 43.5 45.5 43 48.5 43.5C46 41 42.5 40 39.5 41.5C37.5 42.5 36.5 44.5 37 46.5" fill="#D98A2B"/>
+                            <path d="M46 41.5C49 40 52 39.5 55 40C52.5 37.5 49 37 46 38.5C43.5 39.5 42.5 41.5 43 43.5" fill="#E09F52"/>
+                            <path d="M52 38C55 36.5 58 36 61 36.5C58.5 34 55 33.5 52 35C49.5 36 48.5 38 49 40" fill="#D98A2B"/>
+                            <path d="M58 35.5C61 34 64 33.5 67 34C64.5 31.5 61 31 58 32.5C55.5 33.5 54.5 35.5 55 37.5" fill="#E09F52"/>
+                            <!-- Espigas (Par Direito) -->
+                            <path d="M64 34.5C67 33 70 32.5 73 33C70.5 30.5 67 30 64 31.5C61.5 32.5 60.5 34.5 61 36.5" fill="#D98A2B"/>
+                            <path d="M70 34C73 32.5 76 32 79 32.5C76.5 30 73 29.5 70 31C67.5 32 66.5 34 67 36" fill="#E09F52"/>
+                            <path d="M75 34.5C78 33 81 32.5 84 33C81.5 30.5 78 30 75 31.5C72.5 32.5 71.5 34.5 72 36.5" fill="#D98A2B"/>
+                            <path d="M81 36C84 34.5 87 34 90 34.5C87.5 32 84 31.5 81 33C78.5 34 77.5 36 78 38" fill="#E09F52"/>
+                            
+                            <!-- Colmeia / Favos Hexagonais (Baseado na image_7.png) -->
+                            <!-- Linha Superior -->
+                            <polygon points="41,60 55,52 69,60 69,76 55,84 41,76" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <polygon points="69,60 83,52 97,60 97,76 83,84 69,76" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <!-- Linha Meio -->
+                            <polygon points="27,76 41,68 55,76 55,92 41,100 27,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <polygon points="55,76 69,68 83,76 83,92 69,100 55,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <polygon points="83,76 97,68 111,76 111,92 97,100 83,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <!-- Linha Inferior -->
+                            <polygon points="41,92 55,84 69,92 69,108 55,116 41,108" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <polygon points="69,92 83,84 97,92 97,108 83,116 69,108" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+
+                            <!-- Detalhes internos & brilhos (Gota de mel e destaques) -->
+                            <path d="M28 80H34" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M42 63H48" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M56 80H62" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M70 63H76" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M84 80H90" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M42 96H48" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M70 96H76" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
                         </svg>
                     </div>
                     <div>
@@ -606,13 +675,38 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-cocoa-800">
                 
-                <!-- Coluna 1: Marca -->
+                <!-- Coluna 1: Marca com Nova Logo integrada (image_7.png) -->
                 <div class="md:col-span-2 space-y-4">
-                    <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-xl bg-honey-500 flex items-center justify-center text-white">
-                            <i class="fa-solid fa-wheat-awn"></i>
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-honey-100/95 flex items-center justify-center shadow">
+                            <svg class="w-9 h-9" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Ramo de Trigo inclinado por cima (Baseado na image_7.png) -->
+                                <path d="M43 45C33.5 43.5 28.5 50.5 25 54.5" stroke="#D98A2B" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M28 54.5C31.5 52.5 35 51 39 50C37.5 47 34.5 45.5 31.5 47.5" fill="#E9BC82"/>
+                                <!-- Espigas -->
+                                <path d="M40 45C42.5 43.5 45.5 43 48.5 43.5C46 41 42.5 40 39.5 41.5C37.5 42.5 36.5 44.5 37 46.5" fill="#D98A2B"/>
+                                <path d="M46 41.5C49 40 52 39.5 55 40C52.5 37.5 49 37 46 38.5C43.5 39.5 42.5 41.5 43 43.5" fill="#E09F52"/>
+                                <path d="M52 38C55 36.5 58 36 61 36.5C58.5 34 55 33.5 52 35C49.5 36 48.5 38 49 40" fill="#D98A2B"/>
+                                <path d="M58 35.5C61 34 64 33.5 67 34C64.5 31.5 61 31 58 32.5C55.5 33.5 54.5 35.5 55 37.5" fill="#E09F52"/>
+                                <path d="M64 34.5C67 33 70 32.5 73 33C70.5 30.5 67 30 64 31.5C61.5 32.5 60.5 34.5 61 36.5" fill="#D98A2B"/>
+                                <path d="M70 34C73 32.5 76 32 79 32.5C76.5 30 73 29.5 70 31C67.5 32 66.5 34 67 36" fill="#E09F52"/>
+                                <path d="M75 34.5C78 33 81 32.5 84 33C81.5 30.5 78 30 75 31.5C72.5 32.5 71.5 34.5 72 36.5" fill="#D98A2B"/>
+                                <path d="M81 36C84 34.5 87 34 90 34.5C87.5 32 84 31.5 81 33C78.5 34 77.5 36 78 38" fill="#E09F52"/>
+                                
+                                <!-- Colmeia / Favos Hexagonais (Baseado na image_7.png) -->
+                                <polygon points="41,60 55,52 69,60 69,76 55,84 41,76" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                                <polygon points="69,60 83,52 97,60 97,76 83,84 69,76" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                                <polygon points="27,76 41,68 55,76 55,92 41,100 27,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                                <polygon points="55,76 69,68 83,76 83,92 69,100 55,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                                <polygon points="83,76 97,68 111,76 111,92 97,100 83,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                                <polygon points="41,92 55,84 69,92 69,108 55,116 41,108" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                                <polygon points="69,92 83,84 97,92 97,108 83,116 69,108" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            </svg>
                         </div>
-                        <span class="font-serif-title text-2xl font-bold text-white">Pão de Mel</span>
+                        <div>
+                            <span class="font-serif-title text-2xl font-bold text-white block leading-none">Pão de Mel</span>
+                            <span class="text-[10px] uppercase tracking-[0.2em] text-honey-400 font-semibold">Padaria & Confeitaria</span>
+                        </div>
                     </div>
                     <p class="text-sm text-honey-100/70 max-w-md leading-relaxed">
                         Padaria e confeitaria artesanal dedicada a resgatar o sabor da memória afetiva através de mel silvestre puro, fermentação natural e receitas passadas de geração em geração.
