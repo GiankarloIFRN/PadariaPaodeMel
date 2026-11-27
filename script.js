@@ -8,27 +8,27 @@
                 price: 12.90,
                 badge: "Mais Vendido",
                 description: "Massa fofinha de mel silvestre e especiarias, recheio generoso de doce de leite cozido e cobertura de chocolate belga 54%.",
-                image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"
+                image: "https://tse1.mm.bing.net/th/id/OIP.cAYKGWjzCxEFR62P4gv5XAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
             },
             {
                 id: 2,
-                name: "Pão de Mel Brigadeiro Belga & Flor de Sal",
+                name: "Brigadeiro Belga & Flor de Sal",
                 category: "paes-de-mel",
                 categoryLabel: "Pães de Mel",
                 price: 14.50,
                 badge: "Chef Recomenda",
                 description: "Recheado com brigadeiro cremoso de cacau 70% e finalizado com um toque sutil de flor de sal sobre casquinha crocante.",
-                image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80"
+                image: "https://images.unsplash.com/photo-1765946024017-3995b2aa99eb?mark=https:%2F%2Fimages.unsplash.com%2Fopengraph%2Flogo.png&mark-w=64&mark-align=top%2Cleft&mark-pad=50&h=630&w=1200&crop=faces%2Cedges&blend-w=1&blend=000000&blend-mode=normal&blend-alpha=10&auto=format&fit=crop&q=60&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzY2MTk4MTA3fA&ixlib=rb-4.1.0"
             },
             {
                 id: 3,
-                name: "Pão de Mel Trufado de Nozes & Mel",
+                name: "Trufado de Nozes & Mel",
                 category: "paes-de-mel",
                 categoryLabel: "Pães de Mel",
                 price: 15.00,
                 badge: null,
                 description: "Ganache suave de chocolate branco caramelizado com nozes chilenas tostadas e fio de mel puro.",
-                image: "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=700&q=80"
+                image: "https://s2-casavogue.glbimg.com/IaFN9OIrGJVCQ1pHfp8q_AOYvXY=/0x0:620x414/1000x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2022/p/w/h2K4CcQNKiPHbF5gVoWQ/receita-trufa-diet-nozes.jpg"
             },
             {
                 id: 4,
@@ -48,7 +48,7 @@
                 price: 22.00,
                 badge: null,
                 description: "Massa amanteigada extremamente macia, trançada à mão com açúcar mascavo, canela do Ceilão e glacê de baunilha.",
-                image: "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=80"
+                image: "https://images.unsplash.com/photo-1668887463130-82db7a86d72c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGJyaW9jaGV8ZW58MHx8MHx8fDA%3D"
             },
             {
                 id: 6,
@@ -58,7 +58,7 @@
                 price: 24.00,
                 badge: null,
                 description: "Alta hidratação, azeite extra virgem, ramos frescos de alecrim da horta e cristais de sal marinho.",
-                image: "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?auto=format&fit=crop&w=700&q=80"
+                image: "https://images.unsplash.com/photo-1767065887161-36982570167d?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
             },
             {
                 id: 7,
@@ -68,7 +68,7 @@
                 price: 38.00,
                 badge: "Para Compartilhar",
                 description: "Receita tradicional da família servida inteira, com calda quente de mel dourado e castanhas caramelizadas.",
-                image: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=700&q=80"
+                image: "https://tse4.mm.bing.net/th/id/OIP.OohSIZKfZ7sE7o4xP9rjUAHaEd?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
             },
             {
                 id: 8,
