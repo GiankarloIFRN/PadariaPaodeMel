@@ -13,8 +13,8 @@
             {
                 id: 2,
                 name: "Brigadeiro Belga & Flor de Sal",
-                category: "paes-de-mel",
-                categoryLabel: "Pães de Mel",
+                category: "bolos-doces",
+                categoryLabel: "Bolos & Doces",
                 price: 14.50,
                 badge: "Chef Recomenda",
                 description: "Recheado com brigadeiro cremoso de cacau 70% e finalizado com um toque sutil de flor de sal sobre casquinha crocante.",
