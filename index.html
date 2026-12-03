@@ -160,8 +160,20 @@
                     <a href="#contato" class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Contato</a>
                 </nav>
 
-                <!-- Ações: Botão Sacola & Menu Mobile -->
+                <!-- Ações: Botões Sacola,cadastrar e entrar & Menu Mobile -->
                 <div class="flex items-center gap-3">
+                    <!-- Botão Cadastrar -->
+                    <button id="register-btn" type="button" onclick="openRegister()" aria-label="Cadastrar uma nova conta" class="flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-medium text-cocoa-900 border border-honey-200 hover:bg-honey-100 transition-all">
+                        <i class="fa-regular fa-user text-honey-600"></i>
+                        <span id="register-label" class="hidden sm:inline">Cadastrar</span>
+                    </button>
+
+                    <!-- Botão entrar -->
+                    <button id="login-btn" type="button" onclick="openLogin()" aria-label="Entrar na conta" class="relative flex items-center gap-2.5 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all shadow-sm hover:shadow-md active:scale-95s">
+                        <i class="fa-regular fa-user text-honey-600"></i>
+                        <span id="login-label" class="hidden sm:inline">Entrar</span>
+                    </button>
+
                     <!-- Botão Carrinho Interativo -->
                     <button onclick="toggleCart(true)" aria-label="Abrir sacola de pedidos" class="relative flex items-center gap-2.5 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all shadow-sm hover:shadow-md active:scale-95">
                         <i class="fa-solid fa-bag-shopping text-honey-400"></i>
