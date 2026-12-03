@@ -163,14 +163,13 @@
                 <!-- Ações: Botões Sacola,cadastrar e entrar & Menu Mobile -->
                 <div class="flex items-center gap-3">
                     <!-- Botão Cadastrar -->
-                    <button id="register-btn" type="button" onclick="openRegister()" aria-label="Cadastrar uma nova conta" class="flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-medium text-cocoa-900 border border-honey-200 hover:bg-honey-100 transition-all">
-                        <i class="fa-regular fa-user text-honey-600"></i>
-                        <span id="register-label" class="hidden sm:inline">Cadastrar</span>
+                    <button id="register-btn" type="button" onclick="openModal('register-modal')" aria-label="Cadastrar uma nova conta" class="hidden sm:flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-medium text-cocoa-900 border border-honey-200 hover:bg-honey-100 transition-all">
+                        <i class="fa-solid fa-user-plus text-honey-600"></i>
+                        <span class="hidden xl:inline">Cadastrar</span>
                     </button>
-
-                    <!-- Botão entrar -->
-                    <button id="login-btn" type="button" onclick="openLogin()" aria-label="Entrar na conta" class="relative flex items-center gap-2.5 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all shadow-sm hover:shadow-md active:scale-95s">
-                        <i class="fa-regular fa-user text-honey-600"></i>
+                    <!-- Botão Entrar -->
+                    <button id="login-btn" type="button" onclick="openLogin()" aria-label="Entrar na conta" class="flex items-center gap-2 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all active:scale-95">
+                        <i class="fa-regular fa-user text-honey-400"></i>
                         <span id="login-label" class="hidden sm:inline">Entrar</span>
                     </button>
 
@@ -836,6 +835,53 @@
             </button>
         </div>
     </aside>
+        <!-- Pop-up de Login -->
+    <dialog id="login-modal" class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
+        <div class="flex items-center justify-between mb-5">
+            <h3 class="font-serif-title text-2xl font-bold">Entrar</h3>
+            <button type="button" onclick="closeModal('login-modal')" aria-label="Fechar" class="w-9 h-9 rounded-full hover:bg-honey-100"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <form onsubmit="submitLogin(event)" class="space-y-4">
+            <input type="email" id="login-email" required placeholder="E-mail ou nome cadastrado" aria-label="E-mail" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="password" required minlength="6" placeholder="Senha" aria-label="Senha" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <button type="submit" class="w-full py-3.5 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm">Entrar</button>
+        </form>
+        <button type="button" onclick="closeModal('login-modal'); openModal('register-modal')" class="w-full mt-4 text-sm text-honey-700 hover:underline">Não tem conta? Cadastre-se</button>
+    </dialog>
+
+    <!-- Pop-up de Cadastro -->
+    <dialog id="register-modal" class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
+        <div class="flex items-center justify-between mb-5">
+            <h3 class="font-serif-title text-2xl font-bold">Cadastrar</h3>
+            <button type="button" onclick="closeModal('register-modal')" aria-label="Fechar" class="w-9 h-9 rounded-full hover:bg-honey-100"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <form onsubmit="submitRegister(event)" class="space-y-4">
+            <input type="text" id="register-name" required placeholder="Nome" aria-label="Nome" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="email" required placeholder="E-mail" aria-label="E-mail" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="password" id="register-password" required minlength="6" placeholder="Senha (mín. 6 caracteres)" aria-label="Senha" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="password" id="register-confirm" required placeholder="Confirmar senha" aria-label="Confirmar senha" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <p id="register-error" class="hidden text-sm text-terracotta-600">As senhas não são iguais.</p>
+            <button type="submit" class="w-full py-3.5 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm">Criar conta</button>
+        </form>
+    </dialog>
+
+    <!-- Pop-up de Sair -->
+    <dialog id="logout-modal" class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-center text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-honey-100 text-honey-600 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-right-from-bracket"></i>
+        </div>
+        <h3 class="font-serif-title text-2xl font-bold mb-2">Deseja sair da conta?</h3>
+        <p class="text-sm text-cocoa-700 mb-6">Você poderá entrar novamente quando quiser.</p>
+
+        <div class="grid grid-cols-2 gap-3">
+            <button type="button" onclick="closeModal('logout-modal')" class="py-3 rounded-full border border-honey-200 bg-white hover:bg-honey-100 font-semibold text-sm transition-all">
+                Cancelar
+            </button>
+            <button type="button" onclick="logout()" class="py-3 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm transition-all">
+                Sair
+            </button>
+        </div>
+    </dialog>
 
     <!-- Notificação Toast Flutuante -->
     <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-cocoa-900 text-white px-5 py-3 rounded-full shadow-xl flex items-center gap-3 text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 translate-y-4">

@@ -462,3 +462,57 @@
             const dateInput = document.getElementById('order-date');
             if (dateInput) dateInput.min = today;
         });
+
+
+        // LOGIN E CADASTRO (demonstração)
+let loggedUser = null;
+
+function openModal(id) {
+    // Se houver alguém logado, abre o pop-up de sair
+    const target = loggedUser ? 'logout-modal' : id;
+    document.getElementById(target).showModal();
+}
+
+function logout() {
+    setUser(null);
+    closeModal('logout-modal');
+    showToast('Você saiu da conta.');
+}
+function openLogin() {
+    openModal('login-modal');
+}
+
+function closeModal(id) {
+    document.getElementById(id).close();
+}
+
+function setUser(name) {
+    loggedUser = name;
+    document.getElementById('login-label').textContent = name ? `Olá, ${name}` : 'Entrar';
+    document.getElementById('customer-name-cart').value = name || '';
+    // Esconde o Cadastrar enquanto houver usuário logado
+    document.getElementById('register-btn').classList.toggle('sm:flex', !name);
+}
+
+function submitLogin(event) {
+    event.preventDefault();
+    setUser(document.getElementById('login-email').value.split('@')[0]);
+    event.target.reset();
+    closeModal('login-modal');
+    showToast('Login realizado!');
+}
+
+function submitRegister(event) {
+    event.preventDefault();
+    const password = document.getElementById('register-password').value;
+    const confirmation = document.getElementById('register-confirm').value;
+    const error = document.getElementById('register-error');
+
+    error.classList.toggle('hidden', password === confirmation);
+    if (password !== confirmation) return;
+
+    setUser(document.getElementById('register-name').value.trim());
+    event.target.reset();
+    closeModal('register-modal');
+    showToast('Cadastro realizado!');
+}
