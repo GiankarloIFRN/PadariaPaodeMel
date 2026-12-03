@@ -89,7 +89,46 @@
                 badge: "Harmoniza Perfeito",
                 description: "Espresso duplo de grãos especiais da Serra da Mantiqueira, leite vaporizado sedoso, mel silvestre e canela.",
                 image: "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=700&q=80"
+            },
+
+            {
+                id: 10,
+                name: "Capuccino",
+                category: "cafes-bebidas",
+                categoryLabel: "Cafés & Bebidas",
+                price: 12.50,
+                badge: null,
+                description: "Uma deliciosa combinação de café espresso, leite vaporizado e espuma cremosa, com sabor equilibrado e aroma irresistível.",
+                image: "https://media.istockphoto.com/id/505168330/pt/foto/copo-de-caf%C3%A9-latte-cafecom-gr%C3%A3os-de-caf%C3%A9-e-paus-de-canela.jpg?s=612x612&w=0&k=20&c=SO8LoLtoftBKPG9ruXpmtJAw0ZCINWvaLIn83TRmy88="
+
+            },
+
+            {
+                id: 11,
+                name: "Mocaccino",
+                category: "cafes-bebidas",
+                categoryLabel: "Cafés & Bebidas",
+                price: 15.50,
+                badge: null,
+                description: "Uma irresistível combinação de café espresso, chocolate e leite vaporizado, com uma espuma cremosa que proporciona um sabor suave, doce e envolvente",
+                image: "https://coffeelounge.com.br/wp-content/uploads/2020/06/mocaccino-2-square.jpg"
+
+            },
+
+            {
+                id: 12,
+                name: "Mocaccino Dois Frades",
+                category: "cafes-bebidas",
+                categoryLabel: "Cafés & Bebidas",
+                price: 19.50,
+                badge: null,
+                description: "Uma deliciosa combinação de café espresso, chocolate Dois Frades e leite vaporizado, com uma espuma cremosa e um sabor intenso de chocolate, perfeitamente equilibrado com o aroma do café.",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtMd8cYruGL7JW9dSjDmjj1yU8XDRs66Lr68eDtslTsA&s=10"
+
             }
+
+
+
         ];
 
         // Kits especiais (para integração direta na sacola)
