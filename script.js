@@ -282,6 +282,20 @@
             updateCartUI();
         }
 
+        function setCartQty(id, value) {
+            const item = cart.find(item => item.id === id);
+            if (!item) return;
+
+            const quantity = Number(value);
+            if (!Number.isInteger(quantity) || quantity < 1) {
+                updateCartUI();
+                return;
+            }
+
+            item.qty = quantity;
+            updateCartUI();
+        }
+
         function removeItem(id) {
             cart = cart.filter(item => item.id !== id);
             updateCartUI();
@@ -345,7 +359,7 @@
                         <div class="flex items-center gap-3 mt-2">
                             <div class="inline-flex items-center bg-cream border border-honey-200 rounded-lg">
                                 <button onclick="changeQty(${item.id}, -1)" aria-label="Diminuir quantidade" class="w-7 h-7 flex items-center justify-center text-cocoa-900 hover:bg-honey-100 rounded-l-lg text-xs font-bold">-</button>
-                                <span class="px-2.5 text-xs font-bold text-cocoa-900">${item.qty}</span>
+                                <input type="number" min="1" step="1" inputmode="numeric" value="${item.qty}" onchange="setCartQty(${item.id}, this.value)" aria-label="Quantidade de ${item.name}" class="w-10 h-7 bg-transparent text-center text-xs font-bold text-cocoa-900 focus:outline-none focus:ring-1 focus:ring-honey-500">
                                 <button onclick="changeQty(${item.id}, 1)" aria-label="Aumentar quantidade" class="w-7 h-7 flex items-center justify-center text-cocoa-900 hover:bg-honey-100 rounded-r-lg text-xs font-bold">+</button>
                             </div>
                             <button onclick="removeItem(${item.id})" class="text-xs text-terracotta-500 hover:underline font-medium">Remover</button>
