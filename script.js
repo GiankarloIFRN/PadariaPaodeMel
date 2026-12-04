@@ -156,7 +156,7 @@
                 categoryLabel: "Bolos & Doces",
                 price: 3.00,
                 badge: null,
-                description: "Brigadeiro artesanal com chocolate de qualidade, creme de avelã e crocante de castanhas, em uma combinação cremosa e irresistível.",
+                description: "Brigadeiro artesanal com chocolate de qualidade, creme de avelã e cobertura crocante de amendoim, em uma combinação cremosa e irresistível.",
                 image: "./imagens/brigadeiro-ferrero-rocher.jpeg"
             }
 
