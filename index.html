@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pão de Mel — Padaria & Confeitaria Artesanal</title>
-    
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
+
     <!-- Google Fonts: Playfair Display (Serifada) & Plus Jakarta Sans (Sans-serif) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
     <!-- Font Awesome para ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -65,7 +68,7 @@
             color: #3E2723;
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
-        
+
         .font-serif-title {
             font-family: 'Playfair Display', Georgia, serif;
         }
@@ -86,102 +89,183 @@
         ::-webkit-scrollbar {
             width: 8px;
         }
+
         ::-webkit-scrollbar-track {
             background: #FDF8F2;
         }
+
         ::-webkit-scrollbar-thumb {
             background: #D98A2B;
             border-radius: 9999px;
         }
+
         ::-webkit-scrollbar-thumb:hover {
             background: #B86E1D;
         }
     </style>
 </head>
+
 <body class="antialiased selection:bg-honey-500 selection:text-white overflow-x-hidden">
 
     <!-- ==================== HEADER RESPONSIVO ==================== -->
-    <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-cream/95 backdrop-blur-md border-b border-honey-200/60">
+    <header id="navbar"
+        class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-cream/95 backdrop-blur-md border-b border-honey-200/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                
+
                 <!-- Logo Oficial 'Pão de Mel' com Favo de Mel e Ramo de Trigo (idêntico à image_7.png) -->
                 <a href="#inicio" class="flex items-center gap-3.5 group">
-                    <div class="relative w-12 h-12 flex items-center justify-center bg-cream rounded-xl group-hover:scale-105 transition-transform">
+                    <div
+                        class="relative w-12 h-12 flex items-center justify-center bg-cream rounded-xl group-hover:scale-105 transition-transform">
                         <svg class="w-11 h-11" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <!-- Ramo de Trigo inclinado por cima (Baseado na image_7.png) -->
-                            <path d="M43 45C33.5 43.5 28.5 50.5 25 54.5" stroke="#D98A2B" stroke-width="2.5" stroke-linecap="round"/>
-                            <path d="M28 54.5C31.5 52.5 35 51 39 50C37.5 47 34.5 45.5 31.5 47.5" fill="#E9BC82"/>
+                            <path d="M43 45C33.5 43.5 28.5 50.5 25 54.5" stroke="#D98A2B" stroke-width="2.5"
+                                stroke-linecap="round" />
+                            <path d="M28 54.5C31.5 52.5 35 51 39 50C37.5 47 34.5 45.5 31.5 47.5" fill="#E9BC82" />
                             <!-- Espigas (Par Esquerdo) -->
-                            <path d="M40 45C42.5 43.5 45.5 43 48.5 43.5C46 41 42.5 40 39.5 41.5C37.5 42.5 36.5 44.5 37 46.5" fill="#D98A2B"/>
-                            <path d="M46 41.5C49 40 52 39.5 55 40C52.5 37.5 49 37 46 38.5C43.5 39.5 42.5 41.5 43 43.5" fill="#E09F52"/>
-                            <path d="M52 38C55 36.5 58 36 61 36.5C58.5 34 55 33.5 52 35C49.5 36 48.5 38 49 40" fill="#D98A2B"/>
-                            <path d="M58 35.5C61 34 64 33.5 67 34C64.5 31.5 61 31 58 32.5C55.5 33.5 54.5 35.5 55 37.5" fill="#E09F52"/>
+                            <path
+                                d="M40 45C42.5 43.5 45.5 43 48.5 43.5C46 41 42.5 40 39.5 41.5C37.5 42.5 36.5 44.5 37 46.5"
+                                fill="#D98A2B" />
+                            <path d="M46 41.5C49 40 52 39.5 55 40C52.5 37.5 49 37 46 38.5C43.5 39.5 42.5 41.5 43 43.5"
+                                fill="#E09F52" />
+                            <path d="M52 38C55 36.5 58 36 61 36.5C58.5 34 55 33.5 52 35C49.5 36 48.5 38 49 40"
+                                fill="#D98A2B" />
+                            <path d="M58 35.5C61 34 64 33.5 67 34C64.5 31.5 61 31 58 32.5C55.5 33.5 54.5 35.5 55 37.5"
+                                fill="#E09F52" />
                             <!-- Espigas (Par Direito) -->
-                            <path d="M64 34.5C67 33 70 32.5 73 33C70.5 30.5 67 30 64 31.5C61.5 32.5 60.5 34.5 61 36.5" fill="#D98A2B"/>
-                            <path d="M70 34C73 32.5 76 32 79 32.5C76.5 30 73 29.5 70 31C67.5 32 66.5 34 67 36" fill="#E09F52"/>
-                            <path d="M75 34.5C78 33 81 32.5 84 33C81.5 30.5 78 30 75 31.5C72.5 32.5 71.5 34.5 72 36.5" fill="#D98A2B"/>
-                            <path d="M81 36C84 34.5 87 34 90 34.5C87.5 32 84 31.5 81 33C78.5 34 77.5 36 78 38" fill="#E09F52"/>
-                            
+                            <path d="M64 34.5C67 33 70 32.5 73 33C70.5 30.5 67 30 64 31.5C61.5 32.5 60.5 34.5 61 36.5"
+                                fill="#D98A2B" />
+                            <path d="M70 34C73 32.5 76 32 79 32.5C76.5 30 73 29.5 70 31C67.5 32 66.5 34 67 36"
+                                fill="#E09F52" />
+                            <path d="M75 34.5C78 33 81 32.5 84 33C81.5 30.5 78 30 75 31.5C72.5 32.5 71.5 34.5 72 36.5"
+                                fill="#D98A2B" />
+                            <path d="M81 36C84 34.5 87 34 90 34.5C87.5 32 84 31.5 81 33C78.5 34 77.5 36 78 38"
+                                fill="#E09F52" />
+
                             <!-- Colmeia / Favos Hexagonais (Baseado na image_7.png) -->
                             <!-- Linha Superior -->
-                            <polygon points="41,60 55,52 69,60 69,76 55,84 41,76" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                            <polygon points="69,60 83,52 97,60 97,76 83,84 69,76" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <polygon points="41,60 55,52 69,60 69,76 55,84 41,76" fill="#D98A2B" stroke="#3E2723"
+                                stroke-width="2.5" stroke-linejoin="round" />
+                            <polygon points="69,60 83,52 97,60 97,76 83,84 69,76" fill="#D98A2B" stroke="#3E2723"
+                                stroke-width="2.5" stroke-linejoin="round" />
                             <!-- Linha Meio -->
-                            <polygon points="27,76 41,68 55,76 55,92 41,100 27,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                            <polygon points="55,76 69,68 83,76 83,92 69,100 55,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                            <polygon points="83,76 97,68 111,76 111,92 97,100 83,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <polygon points="27,76 41,68 55,76 55,92 41,100 27,92" fill="#D98A2B" stroke="#3E2723"
+                                stroke-width="2.5" stroke-linejoin="round" />
+                            <polygon points="55,76 69,68 83,76 83,92 69,100 55,92" fill="#D98A2B" stroke="#3E2723"
+                                stroke-width="2.5" stroke-linejoin="round" />
+                            <polygon points="83,76 97,68 111,76 111,92 97,100 83,92" fill="#D98A2B" stroke="#3E2723"
+                                stroke-width="2.5" stroke-linejoin="round" />
                             <!-- Linha Inferior -->
-                            <polygon points="41,92 55,84 69,92 69,108 55,116 41,108" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                            <polygon points="69,92 83,84 97,92 97,108 83,116 69,108" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                            <polygon points="41,92 55,84 69,92 69,108 55,116 41,108" fill="#D98A2B" stroke="#3E2723"
+                                stroke-width="2.5" stroke-linejoin="round" />
+                            <polygon points="69,92 83,84 97,92 97,108 83,116 69,108" fill="#D98A2B" stroke="#3E2723"
+                                stroke-width="2.5" stroke-linejoin="round" />
 
                             <!-- Detalhes internos & brilhos (Gota de mel e destaques) -->
-                            <path d="M28 80H34" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M42 63H48" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M56 80H62" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M70 63H76" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M84 80H90" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M42 96H48" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M70 96H76" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M28 80H34" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round" />
+                            <path d="M42 63H48" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round" />
+                            <path d="M56 80H62" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round" />
+                            <path d="M70 63H76" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round" />
+                            <path d="M84 80H90" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round" />
+                            <path d="M42 96H48" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round" />
+                            <path d="M70 96H76" stroke="#F9EEDB" stroke-width="1.5" stroke-linecap="round" />
                         </svg>
                     </div>
                     <div>
-                        <span class="font-serif-title text-2xl font-bold tracking-tight text-cocoa-900 block leading-none">Pão de Mel</span>
-                        <span class="text-[11px] uppercase tracking-[0.2em] text-honey-600 font-semibold">Padaria & Confeitaria</span>
+                        <span
+                            class="font-serif-title text-2xl font-bold tracking-tight text-cocoa-900 block leading-none">Pão
+                            de Mel</span>
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-honey-600 font-semibold">Padaria &
+                            Confeitaria</span>
                     </div>
                 </a>
 
                 <!-- Navegação Desktop -->
                 <nav class="hidden md:flex items-center space-x-8">
-                    <a href="#historia" class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Nossa História</a>
-                    <a href="#cardapio" class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Cardápio</a>
-                    <a href="#encomendas" class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Kits & Encomendas</a>
-                    <a href="#depoimentos" class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Depoimentos</a>
-                    <a href="#contato" class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Contato</a>
+                    <a href="#historia"
+                        class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Nossa
+                        História</a>
+                    <div class="relative group">
+
+                        <!-- Link principal -->
+                        <a href="#cardapio" class="flex items-center gap-2 text-sm font-medium
+              text-cocoa-800 hover:text-honey-600 transition-colors">
+
+                            Cardápio
+                        </a>
+
+                        <!-- Menu suspenso -->
+                        <div class="absolute top-full left-0 hidden
+                group-hover:block group-focus-within:block
+                bg-white shadow-lg rounded-xl
+                border border-honey-200 min-w-52 p-2 z-50">
+
+                            <a href="#cardapio" onclick="filterMenu('todos')" class="block px-4 py-2 text-sm text-cocoa-800
+                  hover:bg-honey-100 rounded-lg">
+                                Todos os Produtos
+                            </a>
+
+                            <a href="#cardapio" onclick="filterMenu('paes-de-mel')" class="block px-4 py-2 text-sm text-cocoa-800
+                  hover:bg-honey-100 rounded-lg">
+                                Pães de Mel
+                            </a>
+
+                            <a href="#cardapio" onclick="filterMenu('paes-artesanais')" class="block px-4 py-2 text-sm text-cocoa-800
+                  hover:bg-honey-100 rounded-lg">
+                                Pães Artesanais
+                            </a>
+
+                            <a href="#cardapio" onclick="filterMenu('bolos-doces')" class="block px-4 py-2 text-sm text-cocoa-800
+                  hover:bg-honey-100 rounded-lg">
+                                Bolos & Doces
+                            </a>
+
+                            <a href="#cardapio" onclick="filterMenu('cafes-bebidas')" class="block px-4 py-2 text-sm text-cocoa-800
+                  hover:bg-honey-100 rounded-lg">
+                                Cafés & Bebidas
+                            </a>
+
+                        </div>
+                    </div>
+
+
+                    <a href="#encomendas"
+                        class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Kits &
+                        Encomendas</a>
+                    <a href="#depoimentos"
+                        class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Depoimentos</a>
+                    <a href="#contato"
+                        class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Contato</a>
                 </nav>
 
                 <!-- Ações: Botões Sacola,cadastrar e entrar & Menu Mobile -->
                 <div class="flex items-center gap-3">
                     <!-- Botão Cadastrar -->
-                    <button id="register-btn" type="button" onclick="openModal('register-modal')" aria-label="Cadastrar uma nova conta" class="hidden sm:flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-medium text-cocoa-900 border border-honey-200 hover:bg-honey-100 transition-all">
+                    <button id="register-btn" type="button" onclick="openModal('register-modal')"
+                        aria-label="Cadastrar uma nova conta"
+                        class="hidden sm:flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-medium text-cocoa-900 border border-honey-200 hover:bg-honey-100 transition-all">
                         <i class="fa-solid fa-user-plus text-honey-600"></i>
                         <span class="hidden xl:inline">Cadastrar</span>
                     </button>
                     <!-- Botão Entrar -->
-                    <button id="login-btn" type="button" onclick="openLogin()" aria-label="Entrar na conta" class="flex items-center gap-2 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all active:scale-95">
+                    <button id="login-btn" type="button" onclick="openLogin()" aria-label="Entrar na conta"
+                        class="flex items-center gap-2 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all active:scale-95">
                         <i class="fa-regular fa-user text-honey-400"></i>
                         <span id="login-label" class="hidden sm:inline">Entrar</span>
                     </button>
 
                     <!-- Botão Carrinho Interativo -->
-                    <button onclick="toggleCart(true)" aria-label="Abrir sacola de pedidos" class="relative flex items-center gap-2.5 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all shadow-sm hover:shadow-md active:scale-95">
+                    <button onclick="toggleCart(true)" aria-label="Abrir sacola de pedidos"
+                        class="relative flex items-center gap-2.5 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all shadow-sm hover:shadow-md active:scale-95">
                         <i class="fa-solid fa-bag-shopping text-honey-400"></i>
                         <span class="hidden sm:inline">Sacola</span>
-                        <span id="cart-badge" class="bg-honey-500 text-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                        <span id="cart-badge"
+                            class="bg-honey-500 text-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
                     </button>
 
                     <!-- Botão Hambúrguer Mobile -->
-                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menu" class="md:hidden p-2.5 rounded-xl text-cocoa-900 hover:bg-honey-100 transition-colors">
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menu"
+                        class="md:hidden p-2.5 rounded-xl text-cocoa-900 hover:bg-honey-100 transition-colors">
                         <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
                     </button>
                 </div>
@@ -189,46 +273,67 @@
         </div>
 
         <!-- Menu Dropdown Mobile -->
-        <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-honey-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
-            <a href="#historia" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Nossa História</a>
-            <a href="#cardapio" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Cardápio Artesanal</a>
-            <a href="#encomendas" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Kits & Encomendas</a>
-            <a href="#depoimentos" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Depoimentos</a>
-            <a href="#contato" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Localização & Contato</a>
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-cream border-b border-honey-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#historia" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Nossa
+                História</a>
+            <a href="#cardapio" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Cardápio
+                Artesanal</a>
+            <a href="#encomendas" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Kits
+                & Encomendas</a>
+            <a href="#depoimentos" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Depoimentos</a>
+            <a href="#contato" onclick="toggleMobileMenu()"
+                class="block px-4 py-3 rounded-xl text-base font-medium text-cocoa-900 hover:bg-honey-100 transition-colors">Localização
+                & Contato</a>
         </div>
     </header>
 
     <!-- ==================== 2. HERO SECTION (STORYTELLING) ==================== -->
     <section id="inicio" class="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
         <!-- Elemento decorativo de fundo -->
-        <div class="absolute top-0 right-0 -z-10 w-96 h-96 bg-honey-200/40 rounded-full blur-3xl translate-x-1/3 -translate-y-1/4"></div>
-        <div class="absolute bottom-0 left-0 -z-10 w-80 h-80 bg-terracotta-400/15 rounded-full blur-3xl -translate-x-1/3 translate-y-1/4"></div>
+        <div
+            class="absolute top-0 right-0 -z-10 w-96 h-96 bg-honey-200/40 rounded-full blur-3xl translate-x-1/3 -translate-y-1/4">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 -z-10 w-80 h-80 bg-terracotta-400/15 rounded-full blur-3xl -translate-x-1/3 translate-y-1/4">
+        </div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
+
                 <!-- Texto Storytelling -->
                 <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-honey-100 border border-honey-200 text-honey-700 text-xs font-semibold uppercase tracking-wider">
+                    <div
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-honey-100 border border-honey-200 text-honey-700 text-xs font-semibold uppercase tracking-wider">
                         <i class="fa-solid fa-wheat-awn"></i>
                         <span>Fornadas diárias desde 1998</span>
                     </div>
 
-                    <h1 class="font-serif-title text-4xl sm:text-5xl lg:text-6xl font-bold text-cocoa-900 leading-[1.15]">
-                        O calor do forno, o perfume das <span class="text-honey-500 italic">especiarias</span> e o abraço do mel puro.
+                    <h1
+                        class="font-serif-title text-4xl sm:text-5xl lg:text-6xl font-bold text-cocoa-900 leading-[1.15]">
+                        O calor do forno, o perfume das <span class="text-honey-500 italic">especiarias</span> e o
+                        abraço do mel puro.
                     </h1>
 
                     <p class="text-base sm:text-lg text-cocoa-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                        Na <strong>Pão de Mel</strong>, cada receita carrega o tempo certo da natureza. Unimos a tradição dos pães de fermentação natural de 36 horas aos nossos clássicos pães de mel banhados em chocolate belga e recheados com doce de leite cozido lentamente.
+                        Na <strong>Pão de Mel</strong>, cada receita carrega o tempo certo da natureza. Unimos a
+                        tradição dos pães de fermentação natural de 36 horas aos nossos clássicos pães de mel banhados
+                        em chocolate belga e recheados com doce de leite cozido lentamente.
                     </p>
 
                     <!-- CTAs Principais -->
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                        <a href="#cardapio" class="w-full sm:w-auto px-8 py-4 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-base shadow-warm hover:shadow-warm-lg transition-all flex items-center justify-center gap-2">
+                        <a href="#cardapio"
+                            class="w-full sm:w-auto px-8 py-4 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-base shadow-warm hover:shadow-warm-lg transition-all flex items-center justify-center gap-2">
                             <span>Explorar Cardápio</span>
                             <i class="fa-solid fa-arrow-right text-sm"></i>
                         </a>
-                        <a href="#encomendas" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white hover:bg-honey-50 text-cocoa-900 border border-cocoa-900/15 font-semibold text-base transition-all flex items-center justify-center gap-2">
+                        <a href="#encomendas"
+                            class="w-full sm:w-auto px-8 py-4 rounded-full bg-white hover:bg-honey-50 text-cocoa-900 border border-cocoa-900/15 font-semibold text-base transition-all flex items-center justify-center gap-2">
                             <i class="fa-solid fa-gift text-terracotta-500"></i>
                             <span>Fazer Encomenda</span>
                         </a>
@@ -253,23 +358,27 @@
 
                 <!-- Composição Visual Hero -->
                 <div class="lg:col-span-6 relative">
-                    <div class="relative rounded-3xl overflow-hidden shadow-warm-lg border-4 border-white aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/4]">
-                        <img 
-                            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80" 
-                            alt="Pães artesanais e doces de mel recém-saídos do forno" 
+                    <div
+                        class="relative rounded-3xl overflow-hidden shadow-warm-lg border-4 border-white aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/4]">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80"
+                            alt="Pães artesanais e doces de mel recém-saídos do forno"
                             onerror="this.src='https://placehold.co/800x800/D98A2B/FDF8F2?text=Padaria+Pao+de+Mel'"
-                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-                        >
-                        <div class="absolute inset-0 bg-gradient-to-t from-cocoa-950/60 via-transparent to-transparent"></div>
-                        
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-cocoa-950/60 via-transparent to-transparent">
+                        </div>
+
                         <!-- Card Flutuante de Destaque -->
-                        <div class="absolute bottom-5 left-5 right-5 sm:right-auto bg-cream/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-honey-200 flex items-center gap-4 max-w-xs">
-                            <div class="w-12 h-12 rounded-xl bg-honey-500/15 text-honey-600 flex items-center justify-center shrink-0 text-xl">
+                        <div
+                            class="absolute bottom-5 left-5 right-5 sm:right-auto bg-cream/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-honey-200 flex items-center gap-4 max-w-xs">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-honey-500/15 text-honey-600 flex items-center justify-center shrink-0 text-xl">
                                 <i class="fa-solid fa-jar"></i>
                             </div>
                             <div>
-                                <p class="text-xs font-semibold uppercase tracking-wider text-honey-600">Receita da Casa</p>
-                                <p class="font-serif-title font-bold text-cocoa-900 text-sm">Pão de Mel Clássico Belga</p>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-honey-600">Receita da Casa
+                                </p>
+                                <p class="font-serif-title font-bold text-cocoa-900 text-sm">Pão de Mel Clássico Belga
+                                </p>
                                 <p class="text-xs text-cocoa-700">Fornada saindo às 15h30</p>
                             </div>
                         </div>
@@ -283,7 +392,7 @@
     <!-- ==================== 3. SEÇÃO NOSSA HISTÓRIA (STORYTELLING) ==================== -->
     <section id="historia" class="py-20 bg-white relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
+
             <!-- Cabeçalho da Seção -->
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
                 <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-500">Nossa Essência</span>
@@ -291,7 +400,8 @@
                     Uma história escrita com farinha, paciência e afeto
                 </h2>
                 <p class="text-cocoa-700 text-base sm:text-lg">
-                    Tudo começou na cozinha da Dona Helena, onde o aroma de cravo, canela e mel anunciava as tardes em família. Hoje, mantemos vivo cada ritual artesanal.
+                    Tudo começou na cozinha da Dona Helena, onde o aroma de cravo, canela e mel anunciava as tardes em
+                    família. Hoje, mantemos vivo cada ritual artesanal.
                 </p>
             </div>
 
@@ -299,51 +409,65 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
                 <div class="lg:col-span-5 relative">
                     <div class="rounded-3xl overflow-hidden shadow-warm aspect-[4/5]">
-                        <img 
-                            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80" 
-                            alt="Mãos preparando massa artesanal com mel" 
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80"
+                            alt="Mãos preparando massa artesanal com mel"
                             onerror="this.src='https://placehold.co/600x750/3E2723/FDF8F2?text=Tradicao+Artesanal'"
-                            class="w-full h-full object-cover"
-                        >
+                            class="w-full h-full object-cover">
                     </div>
                     <!-- Selo circular decorativo -->
-                    <div class="hidden sm:flex absolute -bottom-6 -right-6 w-32 h-32 rounded-full bg-cocoa-900 text-cream flex-col items-center justify-center text-center p-3 shadow-xl border-4 border-cream">
+                    <div
+                        class="hidden sm:flex absolute -bottom-6 -right-6 w-32 h-32 rounded-full bg-cocoa-900 text-cream flex-col items-center justify-center text-center p-3 shadow-xl border-4 border-cream">
                         <span class="font-serif-title text-2xl font-bold text-honey-400">28</span>
-                        <span class="text-[11px] uppercase tracking-wider leading-tight">Anos de Tradição Familiar</span>
+                        <span class="text-[11px] uppercase tracking-wider leading-tight">Anos de Tradição
+                            Familiar</span>
                     </div>
                 </div>
 
                 <!-- Linha do Tempo Storytelling -->
                 <div class="lg:col-span-7 space-y-8">
                     <div class="relative pl-8 border-l-2 border-honey-300 space-y-8">
-                        
+
                         <!-- Marco 1 -->
                         <div class="relative">
-                            <span class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-honey-500 border-4 border-white shadow"></span>
-                            <span class="text-xs font-bold text-honey-600 uppercase tracking-wider">1998 • O Caderno de Receitas</span>
-                            <h3 class="font-serif-title text-xl font-bold text-cocoa-900 mt-1">O primeiro pão de mel da Dona Helena</h3>
+                            <span
+                                class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-honey-500 border-4 border-white shadow"></span>
+                            <span class="text-xs font-bold text-honey-600 uppercase tracking-wider">1998 • O Caderno de
+                                Receitas</span>
+                            <h3 class="font-serif-title text-xl font-bold text-cocoa-900 mt-1">O primeiro pão de mel da
+                                Dona Helena</h3>
                             <p class="text-cocoa-700 text-sm sm:text-base mt-2 leading-relaxed">
-                                Utilizando mel silvestre colhido de pequenos apiários do interior e uma mistura secreta de sete especiarias tostadas na hora, nascia o pão de mel que conquistou vizinhos e amigos.
+                                Utilizando mel silvestre colhido de pequenos apiários do interior e uma mistura secreta
+                                de sete especiarias tostadas na hora, nascia o pão de mel que conquistou vizinhos e
+                                amigos.
                             </p>
                         </div>
 
                         <!-- Marco 2 -->
                         <div class="relative">
-                            <span class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-terracotta-500 border-4 border-white shadow"></span>
-                            <span class="text-xs font-bold text-terracotta-500 uppercase tracking-wider">2012 • O Levain da Família</span>
-                            <h3 class="font-serif-title text-xl font-bold text-cocoa-900 mt-1">A chegada da fermentação natural</h3>
+                            <span
+                                class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-terracotta-500 border-4 border-white shadow"></span>
+                            <span class="text-xs font-bold text-terracotta-500 uppercase tracking-wider">2012 • O Levain
+                                da Família</span>
+                            <h3 class="font-serif-title text-xl font-bold text-cocoa-900 mt-1">A chegada da fermentação
+                                natural</h3>
                             <p class="text-cocoa-700 text-sm sm:text-base mt-2 leading-relaxed">
-                                Cultivamos nosso próprio fermento natural (Levain), respeitando descansos de até 36 horas em câmara fria para garantir pães de casca crocante, miolo alveolado e digestão leve.
+                                Cultivamos nosso próprio fermento natural (Levain), respeitando descansos de até 36
+                                horas em câmara fria para garantir pães de casca crocante, miolo alveolado e digestão
+                                leve.
                             </p>
                         </div>
 
                         <!-- Marco 3 -->
                         <div class="relative">
-                            <span class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-cocoa-900 border-4 border-white shadow"></span>
-                            <span class="text-xs font-bold text-cocoa-800 uppercase tracking-wider">Hoje • A Casa Pão de Mel</span>
-                            <h3 class="font-serif-title text-xl font-bold text-cocoa-900 mt-1">Confeitaria afetiva e café de especialidade</h3>
+                            <span
+                                class="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-cocoa-900 border-4 border-white shadow"></span>
+                            <span class="text-xs font-bold text-cocoa-800 uppercase tracking-wider">Hoje • A Casa Pão de
+                                Mel</span>
+                            <h3 class="font-serif-title text-xl font-bold text-cocoa-900 mt-1">Confeitaria afetiva e
+                                café de especialidade</h3>
                             <p class="text-cocoa-700 text-sm sm:text-base mt-2 leading-relaxed">
-                                Hoje somos um refúgio acolhedor onde cada mordida celebra ingredientes reais: zero conservantes, chocolate nobre 54% cacau e manteiga de verdade.
+                                Hoje somos um refúgio acolhedor onde cada mordida celebra ingredientes reais: zero
+                                conservantes, chocolate nobre 54% cacau e manteiga de verdade.
                             </p>
                         </div>
 
@@ -353,36 +477,48 @@
 
             <!-- Cards de Diferenciais (Ingredientes Selecionados) -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-cream p-6 rounded-2xl border border-honey-200/70 hover:border-honey-400 transition-all hover:shadow-warm">
-                    <div class="w-12 h-12 rounded-xl bg-honey-500/15 text-honey-600 flex items-center justify-center text-xl mb-4">
+                <div
+                    class="bg-cream p-6 rounded-2xl border border-honey-200/70 hover:border-honey-400 transition-all hover:shadow-warm">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-honey-500/15 text-honey-600 flex items-center justify-center text-xl mb-4">
                         <i class="fa-solid fa-droplet"></i>
                     </div>
                     <h4 class="font-serif-title text-lg font-bold text-cocoa-900 mb-2">Mel Silvestre Puro</h4>
-                    <p class="text-sm text-cocoa-700 leading-relaxed">Extraído de floradas nativas sem processamento térmico, preservando aromas florais e nutrientes.</p>
+                    <p class="text-sm text-cocoa-700 leading-relaxed">Extraído de floradas nativas sem processamento
+                        térmico, preservando aromas florais e nutrientes.</p>
                 </div>
 
-                <div class="bg-cream p-6 rounded-2xl border border-honey-200/70 hover:border-honey-400 transition-all hover:shadow-warm">
-                    <div class="w-12 h-12 rounded-xl bg-terracotta-500/15 text-terracotta-500 flex items-center justify-center text-xl mb-4">
+                <div
+                    class="bg-cream p-6 rounded-2xl border border-honey-200/70 hover:border-honey-400 transition-all hover:shadow-warm">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-terracotta-500/15 text-terracotta-500 flex items-center justify-center text-xl mb-4">
                         <i class="fa-solid fa-mortar-pestle"></i>
                     </div>
                     <h4 class="font-serif-title text-lg font-bold text-cocoa-900 mb-2">Especiarias Frescas</h4>
-                    <p class="text-sm text-cocoa-700 leading-relaxed">Canela do Ceilão, cravo, noz-moscada e cardamomo moídos no dia de cada fornada.</p>
+                    <p class="text-sm text-cocoa-700 leading-relaxed">Canela do Ceilão, cravo, noz-moscada e cardamomo
+                        moídos no dia de cada fornada.</p>
                 </div>
 
-                <div class="bg-cream p-6 rounded-2xl border border-honey-200/70 hover:border-honey-400 transition-all hover:shadow-warm">
-                    <div class="w-12 h-12 rounded-xl bg-cocoa-900/10 text-cocoa-900 flex items-center justify-center text-xl mb-4">
+                <div
+                    class="bg-cream p-6 rounded-2xl border border-honey-200/70 hover:border-honey-400 transition-all hover:shadow-warm">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-cocoa-900/10 text-cocoa-900 flex items-center justify-center text-xl mb-4">
                         <i class="fa-solid fa-cookie-bite"></i>
                     </div>
                     <h4 class="font-serif-title text-lg font-bold text-cocoa-900 mb-2">Chocolate Belga</h4>
-                    <p class="text-sm text-cocoa-700 leading-relaxed">Cobertura temperada artesanalmente com chocolate meio amargo 54% para equilíbrio perfeito.</p>
+                    <p class="text-sm text-cocoa-700 leading-relaxed">Cobertura temperada artesanalmente com chocolate
+                        meio amargo 54% para equilíbrio perfeito.</p>
                 </div>
 
-                <div class="bg-cream p-6 rounded-2xl border border-honey-200/70 hover:border-honey-400 transition-all hover:shadow-warm">
-                    <div class="w-12 h-12 rounded-xl bg-honey-500/15 text-honey-600 flex items-center justify-center text-xl mb-4">
+                <div
+                    class="bg-cream p-6 rounded-2xl border border-honey-200/70 hover:border-honey-400 transition-all hover:shadow-warm">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-honey-500/15 text-honey-600 flex items-center justify-center text-xl mb-4">
                         <i class="fa-regular fa-clock"></i>
                     </div>
                     <h4 class="font-serif-title text-lg font-bold text-cocoa-900 mb-2">Fermentação Lenta</h4>
-                    <p class="text-sm text-cocoa-700 leading-relaxed">Até 36 horas de maturação natural para pães saborosos, aromáticos e de fácil digestão.</p>
+                    <p class="text-sm text-cocoa-700 leading-relaxed">Até 36 horas de maturação natural para pães
+                        saborosos, aromáticos e de fácil digestão.</p>
                 </div>
             </div>
 
@@ -390,9 +526,9 @@
     </section>
 
     <!-- ==================== 4. CARDÁPIO ARTESANAL INTERATIVO ==================== -->
-    <section id="cardapio" class="py-20 honeycomb-bg relative">
+    <section id="cardapio" class="py-20 honeycomb-bg relative scroll-mt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
+
             <!-- Cabeçalho -->
             <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
                 <span class="text-xs font-bold uppercase tracking-[0.2em] text-honey-600">Feito Hoje</span>
@@ -406,19 +542,24 @@
 
             <!-- Barra de Filtros por Categoria -->
             <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12" id="category-filters">
-                <button onclick="filterMenu('todos')" data-category="todos" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-cocoa-900 text-white shadow-sm">
+                <button onclick="filterMenu('todos')" data-category="todos"
+                    class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-cocoa-900 text-white shadow-sm">
                     Todos os Produtos
                 </button>
-                <button onclick="filterMenu('paes-de-mel')" data-category="paes-de-mel" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-cocoa-800 hover:bg-honey-100 border border-honey-200">
+                <button onclick="filterMenu('paes-de-mel')" data-category="paes-de-mel"
+                    class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-cocoa-800 hover:bg-honey-100 border border-honey-200">
                     Pães de Mel
                 </button>
-                <button onclick="filterMenu('paes-artesanais')" data-category="paes-artesanais" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-cocoa-800 hover:bg-honey-100 border border-honey-200">
+                <button onclick="filterMenu('paes-artesanais')" data-category="paes-artesanais"
+                    class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-cocoa-800 hover:bg-honey-100 border border-honey-200">
                     Pães Artesanais
                 </button>
-                <button onclick="filterMenu('bolos-doces')" data-category="bolos-doces" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-cocoa-800 hover:bg-honey-100 border border-honey-200">
+                <button onclick="filterMenu('bolos-doces')" data-category="bolos-doces"
+                    class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-cocoa-800 hover:bg-honey-100 border border-honey-200">
                     Bolos & Doces
                 </button>
-                <button onclick="filterMenu('cafes-bebidas')" data-category="cafes-bebidas" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-cocoa-800 hover:bg-honey-100 border border-honey-200">
+                <button onclick="filterMenu('cafes-bebidas')" data-category="cafes-bebidas"
+                    class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-cocoa-800 hover:bg-honey-100 border border-honey-200">
                     Cafés & Bebidas
                 </button>
             </div>
@@ -439,46 +580,56 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-                
+
                 <!-- Coluna Esquerda: Kits Presenteáveis -->
                 <div class="lg:col-span-6 space-y-6">
-                    <span class="inline-block px-3.5 py-1 rounded-full bg-honey-500/20 text-honey-300 text-xs font-bold uppercase tracking-wider">
+                    <span
+                        class="inline-block px-3.5 py-1 rounded-full bg-honey-500/20 text-honey-300 text-xs font-bold uppercase tracking-wider">
                         Presentes & Eventos Corporativos
                     </span>
                     <h2 class="font-serif-title text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
                         Kits Especiais & Encomendas sob Medida
                     </h2>
                     <p class="text-honey-100/80 text-base leading-relaxed">
-                        Surpreenda quem você ama ou encante clientes e convidados com nossas caixas artesanais envoltas em fita de linho e cartão personalizado.
+                        Surpreenda quem você ama ou encante clientes e convidados com nossas caixas artesanais envoltas
+                        em fita de linho e cartão personalizado.
                     </p>
 
                     <!-- Cards de Kits Prontos -->
                     <div class="space-y-4 pt-2">
-                        <div class="bg-cocoa-800/80 border border-honey-500/20 p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div
+                            class="bg-cocoa-800/80 border border-honey-500/20 p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div>
                                 <div class="flex items-center gap-2">
-                                    <h3 class="font-serif-title text-lg font-bold text-honey-300">Caixa Degustação Colmeia (6 un.)</h3>
+                                    <h3 class="font-serif-title text-lg font-bold text-honey-300">Caixa Degustação
+                                        Colmeia (6 un.)</h3>
                                 </div>
-                                <p class="text-sm text-honey-100/75 mt-1">2 Doce de Leite, 2 Brigadeiro Belga, 1 Trufado de Maracujá e 1 Nozes com Mel.</p>
+                                <p class="text-sm text-honey-100/75 mt-1">2 Doce de Leite, 2 Brigadeiro Belga, 1 Trufado
+                                    de Maracujá e 1 Nozes com Mel.</p>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
                                 <span class="font-bold text-lg text-white">R$ 68,00</span>
-                                <button onclick="addToCartById(101)" class="px-4 py-2 rounded-full bg-honey-500 hover:bg-honey-600 text-white text-xs font-semibold transition-colors">
+                                <button onclick="addToCartById(101)"
+                                    class="px-4 py-2 rounded-full bg-honey-500 hover:bg-honey-600 text-white text-xs font-semibold transition-colors">
                                     + Adicionar Kit
                                 </button>
                             </div>
                         </div>
 
-                        <div class="bg-cocoa-800/80 border border-honey-500/20 p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div
+                            class="bg-cocoa-800/80 border border-honey-500/20 p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div>
                                 <div class="flex items-center gap-2">
-                                    <h3 class="font-serif-title text-lg font-bold text-honey-300">Cesta Café da Manhã Afetivo</h3>
+                                    <h3 class="font-serif-title text-lg font-bold text-honey-300">Cesta Café da Manhã
+                                        Afetivo</h3>
                                 </div>
-                                <p class="text-sm text-honey-100/75 mt-1">Pão Levain rústico, 2 pães de mel, bolo de mel com nozes, geleia artesanal e café moído.</p>
+                                <p class="text-sm text-honey-100/75 mt-1">Pão Levain rústico, 2 pães de mel, bolo de mel
+                                    com nozes, geleia artesanal e café moído.</p>
                             </div>
                             <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
                                 <span class="font-bold text-lg text-white">R$ 135,00</span>
-                                <button onclick="addToCartById(102)" class="px-4 py-2 rounded-full bg-honey-500 hover:bg-honey-600 text-white text-xs font-semibold transition-colors">
+                                <button onclick="addToCartById(102)"
+                                    class="px-4 py-2 rounded-full bg-honey-500 hover:bg-honey-600 text-white text-xs font-semibold transition-colors">
                                     + Adicionar Cesta
                                 </button>
                             </div>
@@ -488,25 +639,36 @@
 
                 <!-- Coluna Direita: Formulário Interativo de Encomenda Personalizada -->
                 <div class="lg:col-span-6 bg-cream text-cocoa-900 p-6 sm:p-8 rounded-3xl shadow-2xl">
-                    <h3 class="font-serif-title text-2xl font-bold text-cocoa-900 mb-1">Simular Encomenda para Evento</h3>
-                    <p class="text-sm text-cocoa-700 mb-6">Calcule o valor estimado para festas, casamentos ou lembranças corporativas.</p>
+                    <h3 class="font-serif-title text-2xl font-bold text-cocoa-900 mb-1">Simular Encomenda para Evento
+                    </h3>
+                    <p class="text-sm text-cocoa-700 mb-6">Calcule o valor estimado para festas, casamentos ou
+                        lembranças corporativas.</p>
 
                     <form id="custom-order-form" onsubmit="submitCustomOrder(event)" class="space-y-4">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Seu Nome *</label>
-                                <input type="text" id="order-name" required placeholder="Ex: Mariana Silva" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Seu
+                                    Nome *</label>
+                                <input type="text" id="order-name" required placeholder="Ex: Mariana Silva"
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Data do Evento *</label>
-                                <input type="date" id="order-date" required class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Data
+                                    do Evento *</label>
+                                <input type="date" id="order-date" required
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Tipo de Encomenda</label>
-                                <select id="order-type" onchange="calculateOrderEstimate()" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Tipo
+                                    de Encomenda</label>
+                                <select id="order-type" onchange="calculateOrderEstimate()"
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
                                     <option value="11.50">Pão de Mel Tradicional (R$ 11,50/un)</option>
                                     <option value="13.50">Pão de Mel Recheado Especial (R$ 13,50/un)</option>
                                     <option value="7.50">Mini Pão de Mel p/ Lembrança (R$ 7,50/un)</option>
@@ -514,14 +676,21 @@
                                 </select>
                             </div>
                             <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Quantidade (mín. 10)</label>
-                                <input type="number" id="order-qty" min="10" max="500" value="20" oninput="calculateOrderEstimate()" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
+                                <label
+                                    class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Quantidade
+                                    (mín. 10)</label>
+                                <input type="number" id="order-qty" min="10" max="500" value="20"
+                                    oninput="calculateOrderEstimate()"
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
                             </div>
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Embalagem & Personalização</label>
-                            <select id="order-packaging" onchange="calculateOrderEstimate()" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
+                            <label
+                                class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Embalagem
+                                & Personalização</label>
+                            <select id="order-packaging" onchange="calculateOrderEstimate()"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm">
                                 <option value="0">Celofane Transparente com Laço Cetim (Incluso)</option>
                                 <option value="2.50">Caixinha Kraft Artesanal + Tag Personalizada (+R$ 2,50/un)</option>
                                 <option value="4.00">Embalagem Tecido Linho + Fita Dourada (+R$ 4,00/un)</option>
@@ -529,20 +698,29 @@
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Observações ou Sabores Desejados</label>
-                            <textarea id="order-notes" rows="2" placeholder="Ex: Metade doce de leite, metade brigadeiro belga. Tag com iniciais M&R." class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm"></textarea>
+                            <label
+                                class="block text-xs font-bold uppercase tracking-wider text-cocoa-800 mb-1.5">Observações
+                                ou Sabores Desejados</label>
+                            <textarea id="order-notes" rows="2"
+                                placeholder="Ex: Metade doce de leite, metade brigadeiro belga. Tag com iniciais M&R."
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm"></textarea>
                         </div>
 
                         <!-- Box de Estimativa Dinâmica -->
-                        <div class="bg-honey-100/80 border border-honey-300 rounded-2xl p-4 flex items-center justify-between">
+                        <div
+                            class="bg-honey-100/80 border border-honey-300 rounded-2xl p-4 flex items-center justify-between">
                             <div>
                                 <span class="text-xs font-semibold text-cocoa-700 block">Investimento Estimado:</span>
-                                <span id="order-discount-badge" class="text-[11px] font-bold text-terracotta-600 hidden">Desconto atacado (10%) aplicado!</span>
+                                <span id="order-discount-badge"
+                                    class="text-[11px] font-bold text-terracotta-600 hidden">Desconto atacado (10%)
+                                    aplicado!</span>
                             </div>
-                            <span id="order-estimate-total" class="font-serif-title text-2xl font-bold text-cocoa-900">R$ 230,00</span>
+                            <span id="order-estimate-total"
+                                class="font-serif-title text-2xl font-bold text-cocoa-900">R$ 230,00</span>
                         </div>
 
-                        <button type="submit" class="w-full py-4 rounded-full bg-cocoa-900 hover:bg-cocoa-800 text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
+                        <button type="submit"
+                            class="w-full py-4 rounded-full bg-cocoa-900 hover:bg-cocoa-800 text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
                             <i class="fa-brands fa-whatsapp text-lg text-green-400"></i>
                             <span>Solicitar Orçamento no WhatsApp</span>
                         </button>
@@ -556,11 +734,12 @@
     <!-- ==================== 7. DEPOIMENTOS & LOCALIZAÇÃO ==================== -->
     <section id="depoimentos" class="py-20 bg-cream">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
+
             <!-- Cabeçalho Depoimentos -->
             <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
                 <span class="text-xs font-bold uppercase tracking-[0.2em] text-honey-600">Carinho em Cada Palavra</span>
-                <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-cocoa-900">O que dizem nossos clientes</h2>
+                <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-cocoa-900">O que dizem nossos clientes
+                </h2>
             </div>
 
             <!-- Grid de Depoimentos -->
@@ -568,14 +747,19 @@
                 <div class="bg-white p-7 rounded-3xl shadow-warm border border-honey-100 flex flex-col justify-between">
                     <div>
                         <div class="flex text-honey-500 text-sm mb-4 gap-1">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
                         </div>
                         <p class="text-cocoa-800 text-sm sm:text-base italic leading-relaxed">
-                            "O pão de mel de doce de leite é simplesmente surreal! A massa é úmida, super perfumada com especiarias de verdade e a casquinha de chocolate belga derrete na boca."
+                            "O pão de mel de doce de leite é simplesmente surreal! A massa é úmida, super perfumada com
+                            especiarias de verdade e a casquinha de chocolate belga derrete na boca."
                         </p>
                     </div>
                     <div class="flex items-center gap-3 mt-6 pt-4 border-t border-honey-100">
-                        <div class="w-10 h-10 rounded-full bg-honey-200 text-cocoa-900 font-bold flex items-center justify-center text-sm">CA</div>
+                        <div
+                            class="w-10 h-10 rounded-full bg-honey-200 text-cocoa-900 font-bold flex items-center justify-center text-sm">
+                            CA</div>
                         <div>
                             <p class="font-bold text-sm text-cocoa-900">Camila Andrade</p>
                             <p class="text-xs text-cocoa-700">Cliente fiel há 4 anos</p>
@@ -586,14 +770,19 @@
                 <div class="bg-white p-7 rounded-3xl shadow-warm border border-honey-100 flex flex-col justify-between">
                     <div>
                         <div class="flex text-honey-500 text-sm mb-4 gap-1">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
                         </div>
                         <p class="text-cocoa-800 text-sm sm:text-base italic leading-relaxed">
-                            "Encomendei 80 caixinhas personalizadas para o batizado do meu filho. Todos os convidados elogiaram a apresentação impecável e o sabor inesquecível."
+                            "Encomendei 80 caixinhas personalizadas para o batizado do meu filho. Todos os convidados
+                            elogiaram a apresentação impecável e o sabor inesquecível."
                         </p>
                     </div>
                     <div class="flex items-center gap-3 mt-6 pt-4 border-t border-honey-100">
-                        <div class="w-10 h-10 rounded-full bg-terracotta-400/25 text-cocoa-900 font-bold flex items-center justify-center text-sm">RM</div>
+                        <div
+                            class="w-10 h-10 rounded-full bg-terracotta-400/25 text-cocoa-900 font-bold flex items-center justify-center text-sm">
+                            RM</div>
                         <div>
                             <p class="font-bold text-sm text-cocoa-900">Rafael Monteiro</p>
                             <p class="text-xs text-cocoa-700">Encomenda de Evento</p>
@@ -604,14 +793,19 @@
                 <div class="bg-white p-7 rounded-3xl shadow-warm border border-honey-100 flex flex-col justify-between">
                     <div>
                         <div class="flex text-honey-500 text-sm mb-4 gap-1">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
                         </div>
                         <p class="text-cocoa-800 text-sm sm:text-base italic leading-relaxed">
-                            "Tomar um coado especial acompanhado de uma fatia do pão de fermentação natural na manteiga e um pão de mel de sobremesa virou meu ritual de sábado."
+                            "Tomar um coado especial acompanhado de uma fatia do pão de fermentação natural na manteiga
+                            e um pão de mel de sobremesa virou meu ritual de sábado."
                         </p>
                     </div>
                     <div class="flex items-center gap-3 mt-6 pt-4 border-t border-honey-100">
-                        <div class="w-10 h-10 rounded-full bg-honey-500/25 text-cocoa-900 font-bold flex items-center justify-center text-sm">BF</div>
+                        <div
+                            class="w-10 h-10 rounded-full bg-honey-500/25 text-cocoa-900 font-bold flex items-center justify-center text-sm">
+                            BF</div>
                         <div>
                             <p class="font-bold text-sm text-cocoa-900">Beatriz Ferraz</p>
                             <p class="text-xs text-cocoa-700">Apaixonada por cafés</p>
@@ -621,27 +815,33 @@
             </div>
 
             <!-- Bloco de Localização e Horários -->
-            <div id="contato" class="bg-white rounded-3xl shadow-warm border border-honey-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <div id="contato"
+                class="bg-white rounded-3xl shadow-warm border border-honey-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
                 <div class="lg:col-span-6 p-8 sm:p-10 space-y-6">
-                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-500">Venha nos Visitar</span>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-500">Venha nos
+                        Visitar</span>
                     <h3 class="font-serif-title text-3xl font-bold text-cocoa-900">Nossa Casa & Cafeteria</h3>
                     <p class="text-cocoa-700 text-sm sm:text-base">
-                        Sinta o cheiro do pão saindo do forno e desfrute de um café passado na hora em nosso jardim interno.
+                        Sinta o cheiro do pão saindo do forno e desfrute de um café passado na hora em nosso jardim
+                        interno.
                     </p>
 
                     <div class="space-y-4 pt-2">
                         <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-xl bg-honey-100 text-honey-600 flex items-center justify-center shrink-0 mt-0.5">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-honey-100 text-honey-600 flex items-center justify-center shrink-0 mt-0.5">
                                 <i class="fa-solid fa-location-dot"></i>
                             </div>
                             <div>
                                 <h4 class="font-bold text-sm text-cocoa-900">Endereço</h4>
-                                <p class="text-sm text-cocoa-700">Rua das Acácias, 428 — Jardim Botânico, São Paulo - SP</p>
+                                <p class="text-sm text-cocoa-700">Rua das Acácias, 428 — Jardim Botânico, São Paulo - SP
+                                </p>
                             </div>
                         </div>
 
                         <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-xl bg-honey-100 text-honey-600 flex items-center justify-center shrink-0 mt-0.5">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-honey-100 text-honey-600 flex items-center justify-center shrink-0 mt-0.5">
                                 <i class="fa-regular fa-clock"></i>
                             </div>
                             <div>
@@ -652,7 +852,8 @@
                         </div>
 
                         <div class="flex items-start gap-4">
-                            <div class="w-10 h-10 rounded-xl bg-honey-100 text-honey-600 flex items-center justify-center shrink-0 mt-0.5">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-honey-100 text-honey-600 flex items-center justify-center shrink-0 mt-0.5">
                                 <i class="fa-brands fa-whatsapp"></i>
                             </div>
                             <div>
@@ -665,13 +866,12 @@
 
                 <!-- Imagem ilustrativa da fachada / ambiente acolhedor -->
                 <div class="lg:col-span-6 relative min-h-[300px]">
-                    <img 
-                        src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80" 
-                        alt="Ambiente acolhedor da cafeteria Pão de Mel" 
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+                        alt="Ambiente acolhedor da cafeteria Pão de Mel"
                         onerror="this.src='https://placehold.co/800x600/3E2723/FDF8F2?text=Cafeteria+Pao+de+Mel'"
-                        class="w-full h-full object-cover"
-                    >
-                    <div class="absolute bottom-4 right-4 bg-white/95 backdrop-blur px-4 py-2.5 rounded-xl shadow-md text-xs font-semibold text-cocoa-900 flex items-center gap-2">
+                        class="w-full h-full object-cover">
+                    <div
+                        class="absolute bottom-4 right-4 bg-white/95 backdrop-blur px-4 py-2.5 rounded-xl shadow-md text-xs font-semibold text-cocoa-900 flex items-center gap-2">
                         <span class="w-2.5 h-2.5 rounded-full bg-green-500 animate-pulse"></span>
                         <span>Fornada de Pão de Mel saindo agora</span>
                     </div>
@@ -685,51 +885,78 @@
     <footer class="bg-cocoa-950 text-honey-100/80 pt-16 pb-8 border-t border-cocoa-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-cocoa-800">
-                
+
                 <!-- Coluna 1: Marca com Nova Logo integrada (image_7.png) -->
                 <div class="md:col-span-2 space-y-4">
                     <div class="flex items-center gap-3.5">
                         <div class="w-11 h-11 rounded-xl bg-honey-100/95 flex items-center justify-center shadow">
                             <svg class="w-9 h-9" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <!-- Ramo de Trigo inclinado por cima (Baseado na image_7.png) -->
-                                <path d="M43 45C33.5 43.5 28.5 50.5 25 54.5" stroke="#D98A2B" stroke-width="2.5" stroke-linecap="round"/>
-                                <path d="M28 54.5C31.5 52.5 35 51 39 50C37.5 47 34.5 45.5 31.5 47.5" fill="#E9BC82"/>
+                                <path d="M43 45C33.5 43.5 28.5 50.5 25 54.5" stroke="#D98A2B" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <path d="M28 54.5C31.5 52.5 35 51 39 50C37.5 47 34.5 45.5 31.5 47.5" fill="#E9BC82" />
                                 <!-- Espigas -->
-                                <path d="M40 45C42.5 43.5 45.5 43 48.5 43.5C46 41 42.5 40 39.5 41.5C37.5 42.5 36.5 44.5 37 46.5" fill="#D98A2B"/>
-                                <path d="M46 41.5C49 40 52 39.5 55 40C52.5 37.5 49 37 46 38.5C43.5 39.5 42.5 41.5 43 43.5" fill="#E09F52"/>
-                                <path d="M52 38C55 36.5 58 36 61 36.5C58.5 34 55 33.5 52 35C49.5 36 48.5 38 49 40" fill="#D98A2B"/>
-                                <path d="M58 35.5C61 34 64 33.5 67 34C64.5 31.5 61 31 58 32.5C55.5 33.5 54.5 35.5 55 37.5" fill="#E09F52"/>
-                                <path d="M64 34.5C67 33 70 32.5 73 33C70.5 30.5 67 30 64 31.5C61.5 32.5 60.5 34.5 61 36.5" fill="#D98A2B"/>
-                                <path d="M70 34C73 32.5 76 32 79 32.5C76.5 30 73 29.5 70 31C67.5 32 66.5 34 67 36" fill="#E09F52"/>
-                                <path d="M75 34.5C78 33 81 32.5 84 33C81.5 30.5 78 30 75 31.5C72.5 32.5 71.5 34.5 72 36.5" fill="#D98A2B"/>
-                                <path d="M81 36C84 34.5 87 34 90 34.5C87.5 32 84 31.5 81 33C78.5 34 77.5 36 78 38" fill="#E09F52"/>
-                                
+                                <path
+                                    d="M40 45C42.5 43.5 45.5 43 48.5 43.5C46 41 42.5 40 39.5 41.5C37.5 42.5 36.5 44.5 37 46.5"
+                                    fill="#D98A2B" />
+                                <path
+                                    d="M46 41.5C49 40 52 39.5 55 40C52.5 37.5 49 37 46 38.5C43.5 39.5 42.5 41.5 43 43.5"
+                                    fill="#E09F52" />
+                                <path d="M52 38C55 36.5 58 36 61 36.5C58.5 34 55 33.5 52 35C49.5 36 48.5 38 49 40"
+                                    fill="#D98A2B" />
+                                <path
+                                    d="M58 35.5C61 34 64 33.5 67 34C64.5 31.5 61 31 58 32.5C55.5 33.5 54.5 35.5 55 37.5"
+                                    fill="#E09F52" />
+                                <path
+                                    d="M64 34.5C67 33 70 32.5 73 33C70.5 30.5 67 30 64 31.5C61.5 32.5 60.5 34.5 61 36.5"
+                                    fill="#D98A2B" />
+                                <path d="M70 34C73 32.5 76 32 79 32.5C76.5 30 73 29.5 70 31C67.5 32 66.5 34 67 36"
+                                    fill="#E09F52" />
+                                <path
+                                    d="M75 34.5C78 33 81 32.5 84 33C81.5 30.5 78 30 75 31.5C72.5 32.5 71.5 34.5 72 36.5"
+                                    fill="#D98A2B" />
+                                <path d="M81 36C84 34.5 87 34 90 34.5C87.5 32 84 31.5 81 33C78.5 34 77.5 36 78 38"
+                                    fill="#E09F52" />
+
                                 <!-- Colmeia / Favos Hexagonais (Baseado na image_7.png) -->
-                                <polygon points="41,60 55,52 69,60 69,76 55,84 41,76" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                                <polygon points="69,60 83,52 97,60 97,76 83,84 69,76" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                                <polygon points="27,76 41,68 55,76 55,92 41,100 27,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                                <polygon points="55,76 69,68 83,76 83,92 69,100 55,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                                <polygon points="83,76 97,68 111,76 111,92 97,100 83,92" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                                <polygon points="41,92 55,84 69,92 69,108 55,116 41,108" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
-                                <polygon points="69,92 83,84 97,92 97,108 83,116 69,108" fill="#D98A2B" stroke="#3E2723" stroke-width="2.5" stroke-linejoin="round"/>
+                                <polygon points="41,60 55,52 69,60 69,76 55,84 41,76" fill="#D98A2B" stroke="#3E2723"
+                                    stroke-width="2.5" stroke-linejoin="round" />
+                                <polygon points="69,60 83,52 97,60 97,76 83,84 69,76" fill="#D98A2B" stroke="#3E2723"
+                                    stroke-width="2.5" stroke-linejoin="round" />
+                                <polygon points="27,76 41,68 55,76 55,92 41,100 27,92" fill="#D98A2B" stroke="#3E2723"
+                                    stroke-width="2.5" stroke-linejoin="round" />
+                                <polygon points="55,76 69,68 83,76 83,92 69,100 55,92" fill="#D98A2B" stroke="#3E2723"
+                                    stroke-width="2.5" stroke-linejoin="round" />
+                                <polygon points="83,76 97,68 111,76 111,92 97,100 83,92" fill="#D98A2B" stroke="#3E2723"
+                                    stroke-width="2.5" stroke-linejoin="round" />
+                                <polygon points="41,92 55,84 69,92 69,108 55,116 41,108" fill="#D98A2B" stroke="#3E2723"
+                                    stroke-width="2.5" stroke-linejoin="round" />
+                                <polygon points="69,92 83,84 97,92 97,108 83,116 69,108" fill="#D98A2B" stroke="#3E2723"
+                                    stroke-width="2.5" stroke-linejoin="round" />
                             </svg>
                         </div>
                         <div>
-                            <span class="font-serif-title text-2xl font-bold text-white block leading-none">Pão de Mel</span>
-                            <span class="text-[10px] uppercase tracking-[0.2em] text-honey-400 font-semibold">Padaria & Confeitaria</span>
+                            <span class="font-serif-title text-2xl font-bold text-white block leading-none">Pão de
+                                Mel</span>
+                            <span class="text-[10px] uppercase tracking-[0.2em] text-honey-400 font-semibold">Padaria &
+                                Confeitaria</span>
                         </div>
                     </div>
                     <p class="text-sm text-honey-100/70 max-w-md leading-relaxed">
-                        Padaria e confeitaria artesanal dedicada a resgatar o sabor da memória afetiva através de mel silvestre puro, fermentação natural e receitas passadas de geração em geração.
+                        Padaria e confeitaria artesanal dedicada a resgatar o sabor da memória afetiva através de mel
+                        silvestre puro, fermentação natural e receitas passadas de geração em geração.
                     </p>
                     <div class="flex items-center gap-3 pt-2">
-                        <a href="#inicio" aria-label="Instagram" class="w-10 h-10 rounded-full bg-cocoa-900 hover:bg-honey-500 text-white flex items-center justify-center transition-colors">
+                        <a href="#inicio" aria-label="Instagram"
+                            class="w-10 h-10 rounded-full bg-cocoa-900 hover:bg-honey-500 text-white flex items-center justify-center transition-colors">
                             <i class="fa-brands fa-instagram"></i>
                         </a>
-                        <a href="#inicio" aria-label="Facebook" class="w-10 h-10 rounded-full bg-cocoa-900 hover:bg-honey-500 text-white flex items-center justify-center transition-colors">
+                        <a href="#inicio" aria-label="Facebook"
+                            class="w-10 h-10 rounded-full bg-cocoa-900 hover:bg-honey-500 text-white flex items-center justify-center transition-colors">
                             <i class="fa-brands fa-facebook-f"></i>
                         </a>
-                        <a href="#inicio" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-cocoa-900 hover:bg-honey-500 text-white flex items-center justify-center transition-colors">
+                        <a href="#inicio" aria-label="WhatsApp"
+                            class="w-10 h-10 rounded-full bg-cocoa-900 hover:bg-honey-500 text-white flex items-center justify-center transition-colors">
                             <i class="fa-brands fa-whatsapp"></i>
                         </a>
                     </div>
@@ -741,8 +968,10 @@
                     <ul class="space-y-2.5 text-sm">
                         <li><a href="#inicio" class="hover:text-honey-400 transition-colors">Início</a></li>
                         <li><a href="#historia" class="hover:text-honey-400 transition-colors">Nossa História</a></li>
-                        <li><a href="#cardapio" class="hover:text-honey-400 transition-colors">Cardápio Artesanal</a></li>
-                        <li><a href="#encomendas" class="hover:text-honey-400 transition-colors">Kits & Encomendas</a></li>
+                        <li><a href="#cardapio" class="hover:text-honey-400 transition-colors">Cardápio Artesanal</a>
+                        </li>
+                        <li><a href="#encomendas" class="hover:text-honey-400 transition-colors">Kits & Encomendas</a>
+                        </li>
                         <li><a href="#contato" class="hover:text-honey-400 transition-colors">Localização</a></li>
                     </ul>
                 </div>
@@ -751,9 +980,12 @@
                 <div>
                     <h4 class="font-serif-title text-lg font-bold text-white mb-4">Fornadas</h4>
                     <ul class="space-y-2.5 text-sm">
-                        <li class="flex justify-between"><span>Pães Levain:</span> <span class="text-honey-400 font-medium">08h00 e 16h00</span></li>
-                        <li class="flex justify-between"><span>Pão de Mel:</span> <span class="text-honey-400 font-medium">10h30 e 15h30</span></li>
-                        <li class="flex justify-between"><span>Bolos Caseiros:</span> <span class="text-honey-400 font-medium">09h00</span></li>
+                        <li class="flex justify-between"><span>Pães Levain:</span> <span
+                                class="text-honey-400 font-medium">08h00 e 16h00</span></li>
+                        <li class="flex justify-between"><span>Pão de Mel:</span> <span
+                                class="text-honey-400 font-medium">10h30 e 15h30</span></li>
+                        <li class="flex justify-between"><span>Bolos Caseiros:</span> <span
+                                class="text-honey-400 font-medium">09h00</span></li>
                     </ul>
                 </div>
 
@@ -768,11 +1000,14 @@
 
     <!-- ==================== 6. CARRINHO LATERAL (DRAWER) ==================== -->
     <!-- Backdrop escuro -->
-    <div id="cart-backdrop" onclick="toggleCart(false)" class="fixed inset-0 bg-cocoa-950/60 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity duration-300"></div>
+    <div id="cart-backdrop" onclick="toggleCart(false)"
+        class="fixed inset-0 bg-cocoa-950/60 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity duration-300">
+    </div>
 
     <!-- Painel Lateral do Carrinho -->
-    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full sm:w-[440px] bg-cream z-50 shadow-2xl transform translate-x-full drawer-transition flex flex-col">
-        
+    <aside id="cart-drawer"
+        class="fixed top-0 right-0 h-full w-full sm:w-[440px] bg-cream z-50 shadow-2xl transform translate-x-full drawer-transition flex flex-col">
+
         <!-- Cabeçalho do Carrinho -->
         <div class="p-6 bg-white border-b border-honey-200 flex items-center justify-between">
             <div class="flex items-center gap-3">
@@ -784,7 +1019,8 @@
                     <p class="text-xs text-cocoa-700">Pedido fresco direto da padaria</p>
                 </div>
             </div>
-            <button onclick="toggleCart(false)" aria-label="Fechar sacola" class="w-9 h-9 rounded-full hover:bg-honey-100 text-cocoa-800 flex items-center justify-center transition-colors">
+            <button onclick="toggleCart(false)" aria-label="Fechar sacola"
+                class="w-9 h-9 rounded-full hover:bg-honey-100 text-cocoa-800 flex items-center justify-center transition-colors">
                 <i class="fa-solid fa-xmark text-lg"></i>
             </button>
         </div>
@@ -796,20 +1032,23 @@
 
         <!-- Rodapé do Carrinho (Resumo e Finalização WhatsApp) -->
         <div class="p-6 bg-white border-t border-honey-200 space-y-4">
-            
+
             <!-- Opção de Entrega / Retirada -->
             <div class="grid grid-cols-2 gap-2 p-1 bg-cream rounded-xl border border-honey-200">
-                <button type="button" id="btn-pickup" onclick="setDeliveryMethod('retirada')" class="py-2 rounded-lg text-xs font-bold bg-cocoa-900 text-white transition-all">
+                <button type="button" id="btn-pickup" onclick="setDeliveryMethod('retirada')"
+                    class="py-2 rounded-lg text-xs font-bold bg-cocoa-900 text-white transition-all">
                     Retirar na Loja
                 </button>
-                <button type="button" id="btn-delivery" onclick="setDeliveryMethod('entrega')" class="py-2 rounded-lg text-xs font-bold text-cocoa-800 hover:bg-honey-100 transition-all">
+                <button type="button" id="btn-delivery" onclick="setDeliveryMethod('entrega')"
+                    class="py-2 rounded-lg text-xs font-bold text-cocoa-800 hover:bg-honey-100 transition-all">
                     Entrega (+R$ 8,00)
                 </button>
             </div>
 
             <!-- Campo opcional de nome do cliente -->
             <div>
-                <input type="text" id="customer-name-cart" placeholder="Seu nome para identificar o pedido" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-honey-200 text-sm focus:outline-none focus:border-honey-500">
+                <input type="text" id="customer-name-cart" placeholder="Seu nome para identificar o pedido"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-honey-200 text-sm focus:outline-none focus:border-honey-500">
             </div>
 
             <!-- Valores -->
@@ -829,70 +1068,92 @@
             </div>
 
             <!-- Botão Finalizar no WhatsApp -->
-            <button onclick="checkoutWhatsApp()" id="checkout-btn" disabled class="w-full py-4 rounded-full bg-green-600 hover:bg-green-700 disabled:bg-gray-300 disabled:cursor-not-allowed text-white font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
+            <button onclick="checkoutWhatsApp()" id="checkout-btn" disabled
+                class="w-full py-4 rounded-full bg-green-600 hover:bg-green-700 disabled:bg-gray-300 disabled:cursor-not-allowed text-white font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
                 <i class="fa-brands fa-whatsapp text-lg"></i>
                 <span>Enviar Pedido pelo WhatsApp</span>
             </button>
         </div>
     </aside>
-        <!-- Pop-up de Login -->
-    <dialog id="login-modal" class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
+    <!-- Pop-up de Login -->
+    <dialog id="login-modal"
+        class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
         <div class="flex items-center justify-between mb-5">
             <h3 class="font-serif-title text-2xl font-bold">Entrar</h3>
-            <button type="button" onclick="closeModal('login-modal')" aria-label="Fechar" class="w-9 h-9 rounded-full hover:bg-honey-100"><i class="fa-solid fa-xmark"></i></button>
+            <button type="button" onclick="closeModal('login-modal')" aria-label="Fechar"
+                class="w-9 h-9 rounded-full hover:bg-honey-100"><i class="fa-solid fa-xmark"></i></button>
         </div>
         <form onsubmit="submitLogin(event)" class="space-y-4">
-            <input type="email" id="login-email" required placeholder="E-mail ou nome cadastrado" aria-label="E-mail" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
-            <input type="password" required minlength="6" placeholder="Senha" aria-label="Senha" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
-            <button type="submit" class="w-full py-3.5 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm">Entrar</button>
+            <input type="email" id="login-email" required placeholder="E-mail ou nome cadastrado" aria-label="E-mail"
+                class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="password" required minlength="6" placeholder="Senha" aria-label="Senha"
+                class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <button type="submit"
+                class="w-full py-3.5 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm">Entrar</button>
         </form>
-        <button type="button" onclick="closeModal('login-modal'); openModal('register-modal')" class="w-full mt-4 text-sm text-honey-700 hover:underline">Não tem conta? Cadastre-se</button>
+        <button type="button" onclick="closeModal('login-modal'); openModal('register-modal')"
+            class="w-full mt-4 text-sm text-honey-700 hover:underline">Não tem conta? Cadastre-se</button>
     </dialog>
 
     <!-- Pop-up de Cadastro -->
-    <dialog id="register-modal" class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
+    <dialog id="register-modal"
+        class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
         <div class="flex items-center justify-between mb-5">
             <h3 class="font-serif-title text-2xl font-bold">Cadastrar</h3>
-            <button type="button" onclick="closeModal('register-modal')" aria-label="Fechar" class="w-9 h-9 rounded-full hover:bg-honey-100"><i class="fa-solid fa-xmark"></i></button>
+            <button type="button" onclick="closeModal('register-modal')" aria-label="Fechar"
+                class="w-9 h-9 rounded-full hover:bg-honey-100"><i class="fa-solid fa-xmark"></i></button>
         </div>
         <form onsubmit="submitRegister(event)" class="space-y-4">
-            <input type="text" id="register-name" required placeholder="Nome" aria-label="Nome" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
-            <input type="email" required placeholder="E-mail" aria-label="E-mail" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
-            <input type="password" id="register-password" required minlength="6" placeholder="Senha (mín. 6 caracteres)" aria-label="Senha" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
-            <input type="password" id="register-confirm" required placeholder="Confirmar senha" aria-label="Confirmar senha" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="text" id="register-name" required placeholder="Nome" aria-label="Nome"
+                class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="email" required placeholder="E-mail" aria-label="E-mail"
+                class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="password" id="register-password" required minlength="6" placeholder="Senha (mín. 6 caracteres)"
+                aria-label="Senha" class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <input type="password" id="register-confirm" required placeholder="Confirmar senha"
+                aria-label="Confirmar senha"
+                class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
             <p id="register-error" class="hidden text-sm text-terracotta-600">As senhas não são iguais.</p>
-            <button type="submit" class="w-full py-3.5 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm">Criar conta</button>
+            <button type="submit"
+                class="w-full py-3.5 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm">Criar
+                conta</button>
         </form>
     </dialog>
 
     <!-- Pop-up de Sair -->
-    <dialog id="logout-modal" class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-center text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
-        <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-honey-100 text-honey-600 flex items-center justify-center text-xl">
+    <dialog id="logout-modal"
+        class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-center text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
+        <div
+            class="w-14 h-14 mx-auto mb-4 rounded-full bg-honey-100 text-honey-600 flex items-center justify-center text-xl">
             <i class="fa-solid fa-right-from-bracket"></i>
         </div>
         <h3 class="font-serif-title text-2xl font-bold mb-2">Deseja sair da conta?</h3>
         <p class="text-sm text-cocoa-700 mb-6">Você poderá entrar novamente quando quiser.</p>
 
         <div class="grid grid-cols-2 gap-3">
-            <button type="button" onclick="closeModal('logout-modal')" class="py-3 rounded-full border border-honey-200 bg-white hover:bg-honey-100 font-semibold text-sm transition-all">
+            <button type="button" onclick="closeModal('logout-modal')"
+                class="py-3 rounded-full border border-honey-200 bg-white hover:bg-honey-100 font-semibold text-sm transition-all">
                 Cancelar
             </button>
-            <button type="button" onclick="logout()" class="py-3 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm transition-all">
+            <button type="button" onclick="logout()"
+                class="py-3 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm transition-all">
                 Sair
             </button>
         </div>
     </dialog>
 
     <!-- Notificação Toast Flutuante -->
-    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-cocoa-900 text-white px-5 py-3 rounded-full shadow-xl flex items-center gap-3 text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
+    <div id="toast"
+        class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-cocoa-900 text-white px-5 py-3 rounded-full shadow-xl flex items-center gap-3 text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
         <i class="fa-solid fa-circle-check text-honey-400"></i>
         <span id="toast-message">Item adicionado à sacola!</span>
     </div>
 
     <!-- ==================== JAVASCRIPT INTERATIVO ==================== -->
     <script src="./script.js">
-        
-        
+
+
     </script>
 </body>
+
 </html>
