@@ -125,6 +125,39 @@
                 description: "Uma deliciosa combinação de café espresso, chocolate Dois Frades e leite vaporizado, com uma espuma cremosa e um sabor intenso de chocolate, perfeitamente equilibrado com o aroma do café.",
                 image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtMd8cYruGL7JW9dSjDmjj1yU8XDRs66Lr68eDtslTsA&s=10"
 
+            },
+
+            {
+                id: 13,
+                name: "Brigadeiro de Coco tradicional",
+                category: "bolos-doces",
+                categoryLabel: "Bolos & Doces",
+                price: 2.50,
+                badge: null,
+                description: "Feito com ingredientes selecionados e coco de qualidade, tem textura macia e sabor delicado e irresistível a cada mordida.",
+                image: "./imagens/brigadeiro-coco-tradicional.jpeg"
+            },
+
+            {
+                id: 14,
+                name: "Brigadeiro de Coco queimado",
+                category: "bolos-doces",
+                categoryLabel: "Bolos & Doces",
+                price: 2.50,
+                badge: null,
+                description: "Preparado artesanalmente com ingredientes de qualidade e coco dourado no ponto certo, combina textura macia e sabor tostado irresistível.",
+                image: "./imagens/brigadeiro-coco-queimado.jpeg"
+            },
+
+            {
+                id: 15,
+                name: "Ferrero Rocher",
+                category: "bolos-doces",
+                categoryLabel: "Bolos & Doces",
+                price: 3.00,
+                badge: null,
+                description: "Brigadeiro artesanal com chocolate de qualidade, creme de avelã e crocante de castanhas, em uma combinação cremosa e irresistível.",
+                image: "./imagens/brigadeiro-ferrero-rocher.jpeg"
             }
 
 
