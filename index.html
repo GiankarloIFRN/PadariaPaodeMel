@@ -15,14 +15,14 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Playfair Display (Serifada) & Plus Jakarta Sans (Sans-serif) -->
+    <!-- Usando Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- Font Awesome para ícones -->
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Configuração Customizada do Tailwind -->
@@ -37,19 +37,19 @@
                             200: '#F2D7B1',
                             300: '#E9BC82',
                             400: '#E09F52',
-                            500: '#D98A2B', // Mel Dourado Principal
+                            500: '#D98A2B', 
                             600: '#B86E1D',
                             700: '#925316',
                         },
                         cocoa: {
                             700: '#5D4037',
                             800: '#4E342E',
-                            900: '#3E2723', // Marrom Chocolate/Café Principal
+                            900: '#3E2723', 
                             950: '#271714',
                         },
                         terracotta: {
                             400: '#D47A63',
-                            500: '#C06149', // Terracota Suave
+                            500: '#C06149', 
                             600: '#A14B36',
                         },
                         cream: '#FDF8F2',
@@ -71,7 +71,7 @@
 
 <body class="antialiased selection:bg-honey-500 selection:text-white overflow-x-hidden">
 
-    <!-- ==================== HEADER RESPONSIVO ==================== -->
+    
     <header id="navbar"
         class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-cream/95 backdrop-blur-md border-b border-honey-200/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -150,7 +150,7 @@
                         class="text-sm font-medium text-cocoa-800 hover:text-honey-600 transition-colors">Contato</a>
                 </nav>
 
-                <!-- Ações: Botões Sacola,cadastrar e entrar & Menu Mobile -->
+                
                 <div class="flex items-center gap-3">
                     <!-- Botão Cadastrar -->
                     <button id="register-btn" type="button" onclick="openModal('register-modal')"
@@ -166,7 +166,7 @@
                         <span id="login-label" class="hidden sm:inline">Entrar</span>
                     </button>
 
-                    <!-- Botão Carrinho Interativo -->
+                    <!-- Botão Carrinho -->
                     <button onclick="toggleCart(true)" aria-label="Abrir sacola de pedidos"
                         class="relative flex items-center gap-2.5 bg-cocoa-900 hover:bg-cocoa-800 text-cream px-4 py-2.5 rounded-full text-sm font-medium transition-all shadow-sm hover:shadow-md active:scale-95">
                         <i class="fa-solid fa-bag-shopping text-honey-400"></i>
@@ -175,7 +175,7 @@
                             class="bg-honey-500 text-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
                     </button>
 
-                    <!-- Botão Hambúrguer Mobile -->
+                    
                     <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menu"
                         class="md:hidden p-2.5 rounded-xl text-cocoa-900 hover:bg-honey-100 transition-colors">
                         <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
@@ -204,9 +204,9 @@
         </div>
     </header>
 
-    <!-- ==================== 2. HERO SECTION (STORYTELLING) ==================== -->
+    
     <section id="inicio" class="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
-        <!-- Elemento decorativo de fundo -->
+        
         <div
             class="absolute top-0 right-0 -z-10 w-96 h-96 bg-honey-200/40 rounded-full blur-3xl translate-x-1/3 -translate-y-1/4">
         </div>
@@ -217,7 +217,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
-                <!-- Texto Storytelling -->
+               
                 <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
                     <div
                         class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-honey-100 border border-honey-200 text-honey-700 text-xs font-semibold uppercase tracking-wider">
@@ -232,12 +232,12 @@
                     </h1>
 
                     <p class="text-base sm:text-lg text-cocoa-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                        Na <strong>Pão de Mel</strong>, cada receita carrega o tempo certo da natureza. Unimos a
+                        Na <strong> Padaria Pão de Mel</strong>, cada receita carrega o tempo certo da natureza. Unimos a
                         tradição dos pães de fermentação natural de 36 horas aos nossos clássicos pães de mel banhados
                         em chocolate belga e recheados com doce de leite cozido lentamente.
                     </p>
 
-                    <!-- CTAs Principais -->
+                   
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
                         <a href="#cardapio"
                             class="w-full sm:w-auto px-8 py-4 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-base shadow-warm hover:shadow-warm-lg transition-all flex items-center justify-center gap-2">
@@ -251,7 +251,7 @@
                         </a>
                     </div>
 
-                    <!-- Selos de Confiança -->
+                    
                     <div class="pt-6 border-t border-honey-200/70 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
                         <div>
                             <p class="font-serif-title text-2xl font-bold text-cocoa-900">100%</p>
@@ -268,7 +268,7 @@
                     </div>
                 </div>
 
-                <!-- Composição Visual Hero -->
+                
                 <div class="lg:col-span-6 relative">
                     <div
                         class="relative rounded-3xl overflow-hidden shadow-warm-lg border-4 border-white aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/4]">
@@ -279,7 +279,7 @@
                         <div class="absolute inset-0 bg-gradient-to-t from-cocoa-950/60 via-transparent to-transparent">
                         </div>
 
-                        <!-- Card Flutuante de Destaque -->
+                       
                         <div
                             class="absolute bottom-5 left-5 right-5 sm:right-auto bg-cream/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-honey-200 flex items-center gap-4 max-w-xs">
                             <div
@@ -301,11 +301,11 @@
         </div>
     </section>
 
-    <!-- ==================== 3. SEÇÃO NOSSA HISTÓRIA (STORYTELLING) ==================== -->
+
     <section id="historia" class="py-20 bg-white relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <!-- Cabeçalho da Seção -->
+
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
                 <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-500">Nossa Essência</span>
                 <h2 class="font-serif-title text-3xl sm:text-4xl lg:text-5xl font-bold text-cocoa-900">
@@ -317,7 +317,7 @@
                 </p>
             </div>
 
-            <!-- Grid Narrativo + Imagem -->
+            <!-- Imagem associada ao storytelling -->
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
                 <div class="lg:col-span-5 relative">
                     <div class="rounded-3xl overflow-hidden shadow-warm aspect-[4/5]">
@@ -326,7 +326,7 @@
                             onerror="this.src='https://placehold.co/600x750/3E2723/FDF8F2?text=Tradicao+Artesanal'"
                             class="w-full h-full object-cover">
                     </div>
-                    <!-- Selo circular decorativo -->
+                    
                     <div
                         class="hidden sm:flex absolute -bottom-6 -right-6 w-32 h-32 rounded-full bg-cocoa-900 text-cream flex-col items-center justify-center text-center p-3 shadow-xl border-4 border-cream">
                         <span class="font-serif-title text-2xl font-bold text-honey-400">28</span>
@@ -335,7 +335,7 @@
                     </div>
                 </div>
 
-                <!-- Linha do Tempo Storytelling -->
+                
                 <div class="lg:col-span-7 space-y-8">
                     <div class="relative pl-8 border-l-2 border-honey-300 space-y-8">
 
@@ -437,11 +437,11 @@
         </div>
     </section>
 
-    <!-- ==================== 4. CARDÁPIO ARTESANAL INTERATIVO ==================== -->
+    
     <section id="cardapio" class="py-20 honeycomb-bg relative scroll-mt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <!-- Cabeçalho -->
+            
             <div class="text-center max-w-3xl mx-auto mb-12 space-y-4">
                 <span class="text-xs font-bold uppercase tracking-[0.2em] text-honey-600">Feito Hoje</span>
                 <h2 class="font-serif-title text-3xl sm:text-4xl lg:text-5xl font-bold text-cocoa-900">
@@ -452,7 +452,7 @@
                 </p>
             </div>
 
-            <!-- Barra de Filtros por Categoria -->
+            
             <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12" id="category-filters">
                 <button onclick="filterMenu('todos')" data-category="todos"
                     class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-cocoa-900 text-white shadow-sm">
@@ -476,24 +476,24 @@
                 </button>
             </div>
 
-            <!-- Grid de Produtos (Renderizado via JavaScript) -->
+            
             <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Os cards serão injetados dinamicamente aqui -->
+                
             </div>
 
         </div>
     </section>
 
-    <!-- ==================== 5. ENCOMENDAS & KITS ESPECIAIS ==================== -->
+    
     <section id="encomendas" class="py-20 bg-cocoa-900 text-cream relative overflow-hidden">
-        <!-- Detalhe decorativo -->
+        
         <div class="absolute top-0 right-0 w-96 h-96 bg-honey-500/10 rounded-full blur-3xl"></div>
         <div class="absolute bottom-0 left-0 w-96 h-96 bg-terracotta-500/10 rounded-full blur-3xl"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
 
-                <!-- Coluna Esquerda: Kits Presenteáveis -->
+                
                 <div class="lg:col-span-6 space-y-6">
                     <span
                         class="inline-block px-3.5 py-1 rounded-full bg-honey-500/20 text-honey-300 text-xs font-bold uppercase tracking-wider">
@@ -507,7 +507,7 @@
                         em fita de linho e cartão personalizado.
                     </p>
 
-                    <!-- Cards de Kits Prontos -->
+                    <!-- Kits Prontos -->
                     <div class="space-y-4 pt-2">
                         <div
                             class="bg-cocoa-800/80 border border-honey-500/20 p-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -549,7 +549,7 @@
                     </div>
                 </div>
 
-                <!-- Coluna Direita: Formulário Interativo de Encomenda Personalizada -->
+                
                 <div class="lg:col-span-6 bg-cream text-cocoa-900 p-6 sm:p-8 rounded-3xl shadow-2xl">
                     <h3 class="font-serif-title text-2xl font-bold text-cocoa-900 mb-1">Simular Encomenda para Evento
                     </h3>
@@ -618,7 +618,7 @@
                                 class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 focus:border-honey-500 focus:outline-none text-sm"></textarea>
                         </div>
 
-                        <!-- Box de Estimativa Dinâmica -->
+                        
                         <div
                             class="bg-honey-100/80 border border-honey-300 rounded-2xl p-4 flex items-center justify-between">
                             <div>
@@ -643,18 +643,18 @@
         </div>
     </section>
 
-    <!-- ==================== 7. DEPOIMENTOS & LOCALIZAÇÃO ==================== -->
+    
     <section id="depoimentos" class="py-20 bg-cream">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <!-- Cabeçalho Depoimentos -->
+            
             <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
                 <span class="text-xs font-bold uppercase tracking-[0.2em] text-honey-600">Carinho em Cada Palavra</span>
                 <h2 class="font-serif-title text-3xl sm:text-4xl font-bold text-cocoa-900">O que dizem nossos clientes
                 </h2>
             </div>
 
-            <!-- Grid de Depoimentos -->
+            <!-- Depoimentos -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
                 <div class="bg-white p-7 rounded-3xl shadow-warm border border-honey-100 flex flex-col justify-between">
                     <div>
@@ -726,7 +726,7 @@
                 </div>
             </div>
 
-            <!-- Bloco de Localização e Horários -->
+            <!-- Localização e Horários -->
             <div id="contato"
                 class="bg-white rounded-3xl shadow-warm border border-honey-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
                 <div class="lg:col-span-6 p-8 sm:p-10 space-y-6">
@@ -775,7 +775,7 @@
                     </div>
                 </div>
 
-                <!-- Imagem ilustrativa da fachada / ambiente acolhedor -->
+                
                 <div class="lg:col-span-6 relative min-h-[300px]">
                     <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
                         alt="Ambiente acolhedor da cafeteria Pão de Mel"
@@ -797,7 +797,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-cocoa-800">
 
-                <!-- Coluna 1: Marca com Nova Logo integrada (image_7.png) -->
+                
                 <div class="md:col-span-2 space-y-4">
                     <div class="flex items-center gap-3.5">
                         <div class="w-11 h-11 rounded-xl bg-honey-100/95 flex items-center justify-center shadow">
@@ -829,7 +829,7 @@
                                 <path d="M81 36C84 34.5 87 34 90 34.5C87.5 32 84 31.5 81 33C78.5 34 77.5 36 78 38"
                                     fill="#E09F52" />
 
-                                <!-- Colmeia / Favos Hexagonais (Baseado na image_7.png) -->
+                               
                                 <polygon points="41,60 55,52 69,60 69,76 55,84 41,76" fill="#D98A2B" stroke="#3E2723"
                                     stroke-width="2.5" stroke-linejoin="round" />
                                 <polygon points="69,60 83,52 97,60 97,76 83,84 69,76" fill="#D98A2B" stroke="#3E2723"
@@ -873,7 +873,7 @@
                     </div>
                 </div>
 
-                <!-- Coluna 2: Navegação -->
+                <!-- Navegação -->
                 <div>
                     <h4 class="font-serif-title text-lg font-bold text-white mb-4">Navegação</h4>
                     <ul class="space-y-2.5 text-sm">
@@ -887,7 +887,7 @@
                     </ul>
                 </div>
 
-                <!-- Coluna 3: Horários -->
+                <!-- Horários -->
                 <div>
                     <h4 class="font-serif-title text-lg font-bold text-white mb-4">Fornadas</h4>
                     <ul class="space-y-2.5 text-sm">
@@ -909,17 +909,15 @@
         </div>
     </footer>
 
-    <!-- ==================== 6. CARRINHO LATERAL (DRAWER) ==================== -->
-    <!-- Backdrop escuro -->
+    <!-- CARRINHO LATERAL -->
+    
     <div id="cart-backdrop" onclick="toggleCart(false)"
         class="fixed inset-0 bg-cocoa-950/60 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity duration-300">
     </div>
 
-    <!-- Painel Lateral do Carrinho -->
     <aside id="cart-drawer"
         class="fixed top-0 right-0 h-full w-full sm:w-[440px] bg-cream z-50 shadow-2xl transform translate-x-full drawer-transition flex flex-col">
-
-        <!-- Cabeçalho do Carrinho -->
+    
         <div class="p-6 bg-white border-b border-honey-200 flex items-center justify-between">
             <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-xl bg-honey-100 text-honey-600 flex items-center justify-center">
@@ -936,15 +934,15 @@
             </button>
         </div>
 
-        <!-- Lista de Itens do Carrinho -->
+        <!-- Itens do Carrinho -->
         <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
-            <!-- Itens renderizados via JS -->
+            
         </div>
 
-        <!-- Rodapé do Carrinho (Resumo e Finalização WhatsApp) -->
+        
         <div class="p-6 bg-white border-t border-honey-200 space-y-4">
 
-            <!-- Opção de Entrega / Retirada -->
+            
             <div class="grid grid-cols-2 gap-2 p-1 bg-cream rounded-xl border border-honey-200">
                 <button type="button" id="btn-pickup" onclick="setDeliveryMethod('retirada')"
                     class="py-2 rounded-lg text-xs font-bold bg-cocoa-900 text-white transition-all">
@@ -956,7 +954,7 @@
                 </button>
             </div>
 
-            <!-- Campo opcional de nome do cliente -->
+            
             <div>
                 <input type="text" id="customer-name-cart" placeholder="Seu nome para identificar o pedido"
                     class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-honey-200 text-sm focus:outline-none focus:border-honey-500">
@@ -978,7 +976,7 @@
                 </div>
             </div>
 
-            <!-- Botão Finalizar no WhatsApp -->
+            
             <button onclick="checkoutWhatsApp()" id="checkout-btn" disabled
                 class="w-full py-4 rounded-full bg-green-600 hover:bg-green-700 disabled:bg-gray-300 disabled:cursor-not-allowed text-white font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
                 <i class="fa-brands fa-whatsapp text-lg"></i>
@@ -1070,14 +1068,14 @@
         </div>
     </dialog>
 
-    <!-- Notificação Toast Flutuante -->
+    
     <div id="toast"
         class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-cocoa-900 text-white px-5 py-3 rounded-full shadow-xl flex items-center gap-3 text-sm font-medium opacity-0 pointer-events-none transition-all duration-300 translate-y-4">
         <i class="fa-solid fa-circle-check text-honey-400"></i>
         <span id="toast-message">Item adicionado à sacola!</span>
     </div>
 
-    <!-- ==================== JAVASCRIPT INTERATIVO ==================== -->
+    <!-- INTERATIVIDADE -->
     <script src="./script.js">
 
 
