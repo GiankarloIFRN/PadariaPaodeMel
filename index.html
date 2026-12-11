@@ -1055,8 +1055,24 @@
         <button type="button" onclick="closeModal('login-modal'); openModal('register-modal')"
             class="w-full mt-4 text-sm text-honey-700 hover:underline">Não tem conta? Cadastre-se</button>
         
-        <button type="button" onclick="closeModal('login-modal'); openModal('register-modal')"
-            class="w-full mt-4 text-sm text-honey-700 hover:underline">Não tem conta? Cadastre-se</button>
+        <button type="button" onclick="closeModal('login-modal'); openModal('recover-modal')"
+            class="w-full mt-2 text-sm text-honey-700 hover:underline">Esqueceu a senha?</button>
+    </dialog>
+
+    <!-- Pop-up de Recuperar Senha -->
+    <dialog id="recover-modal"
+        class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-cream p-6 text-cocoa-900 shadow-2xl backdrop:bg-cocoa-950/60 backdrop:backdrop-blur-sm">
+        <div class="flex items-center justify-between mb-5">
+            <h3 class="font-serif-title text-2xl font-bold">Recuperar senha</h3>
+            <button type="button" onclick="closeModal('recover-modal')" aria-label="Fechar"
+                class="w-9 h-9 rounded-full hover:bg-honey-100"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <form onsubmit="submitRecover(event)" class="space-y-4">
+            <input type="email" required placeholder="Digite seu e-mail" aria-label="E-mail"
+                class="w-full px-4 py-3 rounded-xl bg-white border border-honey-200 text-sm">
+            <button type="submit"
+                class="w-full py-3.5 rounded-full bg-honey-500 hover:bg-honey-600 text-white font-semibold text-sm">Enviar link</button>
+        </form>
     </dialog>
 
     <!-- Pop-up de Cadastro -->

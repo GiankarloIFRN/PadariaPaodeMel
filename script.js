@@ -563,3 +563,9 @@ function submitRegister(event) {
     closeModal('register-modal');
     showToast('Cadastro realizado!');
 }
+function submitRecover(event) {
+    event.preventDefault();          // não recarrega a página
+    event.target.reset();            // limpa o campo
+    closeModal('recover-modal');     // fecha a janela
+    showToast('Pedido de recuperação registrado (demonstração).');
+}
